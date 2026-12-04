@@ -1,0 +1,17 @@
+# MedReport AI - LoRA Adapter Configuration (Colab Free Optimized)
+lora:
+  r: 8 # Colab Free Rule: rank 8
+  lora_alpha: 16 # Colab Free Rule: alpha 16 (scaling factor alpha/r = 2.0)
+  lora_dropout: 0.05
+  bias: "none"
+  task_type: "CAUSAL_LM"
+  target_modules:
+    - "q_proj"
+    - "k_proj"
+    - "v_proj"
+    - "o_proj"
+    - "gate_proj"
+    - "up_proj"
+    - "down_proj"
+  modules_to_save: null
+

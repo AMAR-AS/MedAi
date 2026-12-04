@@ -1,0 +1,603 @@
+{
+  "timestamp": "2026-11-07T03:50:48.215664+00:00",
+  "phases": {
+    "phase_1_audit": {
+      "adapter_weights_present": true,
+      "adapter_weights_size_mb": 63.06,
+      "adapter_config_present": true,
+      "tokenizer_present": true,
+      "tokenizer_size_mb": 10.89,
+      "adapter_metadata_present": true,
+      "adapter_metadata": {
+        "base_model_id": "Qwen/Qwen3-4B",
+        "revision": "main",
+        "adapter_name": "medreport-qwen3-4b",
+        "completed_at": "2026-11-07T02:05:55.203096+00:00",
+        "train_loss": 2.997549374898275,
+        "epochs": 3,
+        "hardware": "Tesla T4",
+        "lora_r": 8,
+        "lora_alpha": 16
+      },
+      "active_adapter_verified": true,
+      "components": {
+        "chest_xray": {
+          "model": "DenseNet-121",
+          "status": "FUNCTIONAL",
+          "genuine_dl": true,
+          "weights": "densenet121-res224-all (NIH/CheXpert/MIMIC)"
+        },
+        "brain_mri": {
+          "model": "BraTS U-Net",
+          "status": "FUNCTIONAL",
+          "genuine_dl": true,
+          "weights": "MONAI U-Net PyTorch Checkpoint"
+        },
+        "ecg_cardiology": {
+          "model": "1D-ResNet",
+          "status": "FUNCTIONAL",
+          "genuine_dl": true,
+          "signal_processing": "Butterworth + Pan-Tompkins"
+        },
+        "clinical_laboratory": {
+          "model": "EasyOCR CRNN + PyPDF",
+          "status": "FUNCTIONAL",
+          "genuine_ocr": true,
+          "ranges": "Clinical Reference Interval Table"
+        },
+        "multimodal_synthesis": {
+          "model": "Rule-Based Clinical Decision Engine",
+          "status": "FUNCTIONAL",
+          "guidelines": "RAG Clinical Practice Guidelines"
+        },
+        "llm_report_synthesis": {
+          "model": "Qwen3-4B + LoRA (Dual-Mode: CUDA GPU / CPU Hybrid)",
+          "status": "FUNCTIONAL",
+          "adapter": "medreport-qwen3-4b"
+        },
+        "clinical_qa_agent": {
+          "model": "Deterministic Clinical QA Agent",
+          "status": "FUNCTIONAL",
+          "hallucination_guard": true
+        },
+        "sqlite_database": {
+          "model": "SQLAlchemy ORM + SQLite",
+          "status": "FUNCTIONAL",
+          "tables": [
+            "patients",
+            "examinations",
+            "modality_results",
+            "medical_reports",
+            "audit_logs"
+          ]
+        },
+        "react_frontend": {
+          "model": "React 19 + Vite + Tailwind CSS",
+          "status": "FUNCTIONAL",
+          "tested_with_puppeteer": true
+        }
+      }
+    },
+    "phase_2_modules": {
+      "chest_xray": {
+        "status": "PASSED",
+        "model": "DenseNet121-res224-all",
+        "top_finding": {
+          "label": "Enlarged Cardiomediastinum",
+          "probability": 0.6704,
+          "severity": "Moderate"
+        },
+        "gradcam_coverage_pct": 19.1,
+        "total_pathologies_evaluated": 10
+      },
+      "brain_mri": {
+        "status": "PASSED",
+        "model": "MONAI-BraTS-UNet",
+        "tumor_detected": true,
+        "tumor_type": "Glioma",
+        "area_cm2": 37.93,
+        "volume_cm3": 70.17
+      },
+      "ecg": {
+        "status": "PASSED",
+        "model": "ResNet1D-PTBXL",
+        "rhythm": "Atrial Fibrillation",
+        "heart_rate_bpm": 137,
+        "intervals": {
+          "pr_interval": 165,
+          "qrs_duration": 60,
+          "qt_interval": 258,
+          "qtc_interval": 391
+        }
+      },
+      "laboratory": {
+        "status": "PASSED",
+        "model": "EasyOCR-CRNN",
+        "total_analytes": 3,
+        "abnormal_count": 2,
+        "abnormal_analytes": [
+          {
+            "test_name": "White Blood Cells (WBC)",
+            "value": 15.4,
+            "unit": "10^3/uL",
+            "reference_range": "4.5 - 11.0",
+            "status": "HIGH",
+            "clinical_flag": "Above Normal",
+            "reference_range_missing": false,
+            "raw_line": "White Blood Cells (WBC) 15.4 4.5 - 11.0 10^3/uL"
+          },
+          {
+            "test_name": "C-Reactive Protein (CRP)",
+            "value": 48.2,
+            "unit": "mg/L",
+            "reference_range": "0.0 - 5.0",
+            "status": "HIGH",
+            "clinical_flag": "Above Normal",
+            "reference_range_missing": false,
+            "raw_line": "C-Reactive Protein (CRP) 48.2 0.0 - 5.0 mg/L"
+          }
+        ]
+      }
+    },
+    "phase_3_e2e": [
+      {
+        "case_id": "case_01_pneumonia",
+        "status": "PASSED",
+        "patient_id": "df62e8c4-a317-4e18-bc3c-275d7fc1352e",
+        "report_id": "33fda814-1707-481a-abc4-c0a01244b9d6",
+        "qa_is_valid": true,
+        "pdf_size_bytes": 3236
+      },
+      {
+        "case_id": "case_02_brain_tumor",
+        "status": "PASSED",
+        "patient_id": "bebd339e-27eb-4d0a-a587-da1de5b62f63",
+        "report_id": "98aae55e-2f98-4854-9b37-4391a7288e2c",
+        "qa_is_valid": true,
+        "pdf_size_bytes": 3734
+      },
+      {
+        "case_id": "case_03_cardiac_arrhythmia",
+        "status": "PASSED",
+        "patient_id": "ee3c7e46-bf4c-4aa8-8d66-6f9a26be9a90",
+        "report_id": "54bf2586-d2dd-4686-a01c-672de054ca1e",
+        "qa_is_valid": true,
+        "pdf_size_bytes": 3594
+      },
+      {
+        "case_id": "case_04_full_multimodal",
+        "status": "PASSED",
+        "patient_id": "69dd7ee4-8ca9-4276-a1b0-da749986574f",
+        "report_id": "d94812e2-adb4-40fa-b2cc-1b57ba2af574",
+        "qa_is_valid": true,
+        "pdf_size_bytes": 5234
+      }
+    ],
+    "phase_4_llm": {
+      "model_provenance": {
+        "status": "operational",
+        "base_model": "Qwen/Qwen3-4B",
+        "adapter_name": "medreport-qwen3-4b",
+        "adapter_installed": true,
+        "adapter_path": "ai\\llm\\artifacts\\checkpoints\\medreport-qwen3-4b\\final_adapter",
+        "training_hardware": "Tesla T4",
+        "training_loss": 2.997549374898275,
+        "epochs_completed": 3,
+        "lora_r": 8,
+        "lora_alpha": 16,
+        "training_completed_at": "2026-11-07T02:05:55.203096+00:00",
+        "inference_device": "Intel Core 5 (CPU Development Mode)",
+        "supported_modalities": [
+          "Chest Radiography (CXR)",
+          "Brain MRI (Neuro-Oncology)",
+          "12-Lead ECG",
+          "Clinical Laboratory Analysis",
+          "Multimodal Synthesis"
+        ]
+      },
+      "missing_and_normal_findings": "PASSED",
+      "discordance_detection": {
+        "status": "PASSED",
+        "detected_discordances": [
+          {
+            "category": "Structural vs Electrophysiological Discordance",
+            "modalities": [
+              "xray",
+              "ecg"
+            ],
+            "description": "Chest radiograph indicates enlarged cardiac silhouette (Cardiomegaly), whereas 12-lead ECG shows normal sinus rhythm without standard voltage criteria for left ventricular hypertrophy.",
+            "action_recommended": "Recommend formal transthoracic echocardiogram (TTE) to evaluate chamber dimensions, pericardial effusion, and left ventricular ejection fraction."
+          }
+        ]
+      },
+      "hallucination_prevention": {
+        "status": "PASSED",
+        "flags_triggered": [
+          "Unsupported clinical entity: 'metastatic' is mentioned in the report text without supporting diagnostic source data.",
+          "Unsupported clinical entity: 'craniotomy' is mentioned in the report text without supporting diagnostic source data.",
+          "Unsupported clinical entity: 'pulmonary embolism' is mentioned in the report text without supporting diagnostic source data."
+        ]
+      },
+      "schema_compliance": "PASSED"
+    },
+    "phase_5_negative": {
+      "corrupted_cxr": "PASSED",
+      "corrupted_mri": "PASSED",
+      "ecg_nan_sanitization": "PASSED",
+      "ecg_short_rejection": "PASSED",
+      "blank_lab_document": "PASSED",
+      "malicious_file_prevention": "PASSED"
+    },
+    "phase_6_quality": {
+      "section_completeness": "100%",
+      "units_integrity": {
+        "bpm_heart_rate": true,
+        "conduction_intervals_ms": true,
+        "cm2_cross_sectional_area": true,
+        "cm3_volumetric_depth": true,
+        "percentage_confidence": true
+      },
+      "governance_status": "VERIFIED_DRAFT_ONLY"
+    }
+  },
+  "pass_fail_matrix": {
+    "Phase 1: Project Audit": "PASSED",
+    "Phase 2: Individual Module Testing": "PASSED",
+    "Phase 3: End-to-End Pipeline Testing": "PASSED",
+    "Phase 4: LLM Validation": "PASSED",
+    "Phase 5: Negative Testing": "PASSED",
+    "Phase 6: Report Quality & Governance": "PASSED"
+  },
+  "identified_bugs": [],
+  "evaluation_metrics": {
+    "chest_xray": {
+      "model_name": "DenseNet",
+      "total_evaluated_samples": 2,
+      "macro_metrics": {
+        "macro_auroc": 0.3333,
+        "macro_f1_score": 0.1111
+      },
+      "per_class_metrics": {
+        "Atelectasis": {
+          "auroc": "N/A",
+          "sensitivity": 0.0,
+          "recall": 0.0,
+          "specificity": 0.0,
+          "precision": 0.0,
+          "f1_score": 0.0,
+          "true_positives": 0,
+          "false_positives": 2,
+          "true_negatives": 0,
+          "false_negatives": 0,
+          "support": 0
+        },
+        "Consolidation": {
+          "auroc": "N/A",
+          "sensitivity": 0.0,
+          "recall": 0.0,
+          "specificity": 0.0,
+          "precision": 0.0,
+          "f1_score": 0.0,
+          "true_positives": 0,
+          "false_positives": 2,
+          "true_negatives": 0,
+          "false_negatives": 0,
+          "support": 0
+        },
+        "Infiltration": {
+          "auroc": 0.0,
+          "sensitivity": 1.0,
+          "recall": 1.0,
+          "specificity": 0.0,
+          "precision": 0.5,
+          "f1_score": 0.6667,
+          "true_positives": 1,
+          "false_positives": 1,
+          "true_negatives": 0,
+          "false_negatives": 0,
+          "support": 1
+        },
+        "Pneumothorax": {
+          "auroc": "N/A",
+          "sensitivity": 0.0,
+          "recall": 0.0,
+          "specificity": 0.0,
+          "precision": 0.0,
+          "f1_score": 0.0,
+          "true_positives": 0,
+          "false_positives": 2,
+          "true_negatives": 0,
+          "false_negatives": 0,
+          "support": 0
+        },
+        "Edema": {
+          "auroc": "N/A",
+          "sensitivity": 0.0,
+          "recall": 0.0,
+          "specificity": 0.0,
+          "precision": 0.0,
+          "f1_score": 0.0,
+          "true_positives": 0,
+          "false_positives": 2,
+          "true_negatives": 0,
+          "false_negatives": 0,
+          "support": 0
+        },
+        "Emphysema": {
+          "auroc": "N/A",
+          "sensitivity": 0.0,
+          "recall": 0.0,
+          "specificity": 0.0,
+          "precision": 0.0,
+          "f1_score": 0.0,
+          "true_positives": 0,
+          "false_positives": 2,
+          "true_negatives": 0,
+          "false_negatives": 0,
+          "support": 0
+        },
+        "Fibrosis": {
+          "auroc": "N/A",
+          "sensitivity": 0.0,
+          "recall": 0.0,
+          "specificity": 0.0,
+          "precision": 0.0,
+          "f1_score": 0.0,
+          "true_positives": 0,
+          "false_positives": 2,
+          "true_negatives": 0,
+          "false_negatives": 0,
+          "support": 0
+        },
+        "Effusion": {
+          "auroc": "N/A",
+          "sensitivity": 0.0,
+          "recall": 0.0,
+          "specificity": 0.0,
+          "precision": 0.0,
+          "f1_score": 0.0,
+          "true_positives": 0,
+          "false_positives": 2,
+          "true_negatives": 0,
+          "false_negatives": 0,
+          "support": 0
+        },
+        "Pneumonia": {
+          "auroc": 1.0,
+          "sensitivity": 1.0,
+          "recall": 1.0,
+          "specificity": 0.0,
+          "precision": 0.5,
+          "f1_score": 0.6667,
+          "true_positives": 1,
+          "false_positives": 1,
+          "true_negatives": 0,
+          "false_negatives": 0,
+          "support": 1
+        },
+        "Pleural_Thickening": {
+          "auroc": "N/A",
+          "sensitivity": 0.0,
+          "recall": 0.0,
+          "specificity": 0.0,
+          "precision": 0.0,
+          "f1_score": 0.0,
+          "true_positives": 0,
+          "false_positives": 2,
+          "true_negatives": 0,
+          "false_negatives": 0,
+          "support": 0
+        },
+        "Cardiomegaly": {
+          "auroc": 0.0,
+          "sensitivity": 1.0,
+          "recall": 1.0,
+          "specificity": 0.0,
+          "precision": 0.5,
+          "f1_score": 0.6667,
+          "true_positives": 1,
+          "false_positives": 1,
+          "true_negatives": 0,
+          "false_negatives": 0,
+          "support": 1
+        },
+        "Nodule": {
+          "auroc": "N/A",
+          "sensitivity": 0.0,
+          "recall": 0.0,
+          "specificity": 0.0,
+          "precision": 0.0,
+          "f1_score": 0.0,
+          "true_positives": 0,
+          "false_positives": 2,
+          "true_negatives": 0,
+          "false_negatives": 0,
+          "support": 0
+        },
+        "Mass": {
+          "auroc": "N/A",
+          "sensitivity": 0.0,
+          "recall": 0.0,
+          "specificity": 0.0,
+          "precision": 0.0,
+          "f1_score": 0.0,
+          "true_positives": 0,
+          "false_positives": 2,
+          "true_negatives": 0,
+          "false_negatives": 0,
+          "support": 0
+        },
+        "Hernia": {
+          "auroc": "N/A",
+          "sensitivity": 0.0,
+          "recall": 0.0,
+          "specificity": 0.0,
+          "precision": 0.0,
+          "f1_score": 0.0,
+          "true_positives": 0,
+          "false_positives": 2,
+          "true_negatives": 0,
+          "false_negatives": 0,
+          "support": 0
+        },
+        "Lung Lesion": {
+          "auroc": "N/A",
+          "sensitivity": 0.0,
+          "recall": 0.0,
+          "specificity": 0.0,
+          "precision": 0.0,
+          "f1_score": 0.0,
+          "true_positives": 0,
+          "false_positives": 2,
+          "true_negatives": 0,
+          "false_negatives": 0,
+          "support": 0
+        },
+        "Fracture": {
+          "auroc": "N/A",
+          "sensitivity": 0.0,
+          "recall": 0.0,
+          "specificity": 0.0,
+          "precision": 0.0,
+          "f1_score": 0.0,
+          "true_positives": 0,
+          "false_positives": 2,
+          "true_negatives": 0,
+          "false_negatives": 0,
+          "support": 0
+        },
+        "Lung Opacity": {
+          "auroc": "N/A",
+          "sensitivity": 0.0,
+          "recall": 0.0,
+          "specificity": 0.0,
+          "precision": 0.0,
+          "f1_score": 0.0,
+          "true_positives": 0,
+          "false_positives": 2,
+          "true_negatives": 0,
+          "false_negatives": 0,
+          "support": 0
+        },
+        "Enlarged Cardiomediastinum": {
+          "auroc": "N/A",
+          "sensitivity": 0.0,
+          "recall": 0.0,
+          "specificity": 0.0,
+          "precision": 0.0,
+          "f1_score": 0.0,
+          "true_positives": 0,
+          "false_positives": 2,
+          "true_negatives": 0,
+          "false_negatives": 0,
+          "support": 0
+        }
+      }
+    },
+    "brain_mri": {
+      "model_name": "BraTSUNetModel",
+      "total_evaluated_cases": 1,
+      "macro_metrics": {
+        "mean_dice_coefficient": 1.0,
+        "mean_hausdorff_distance_px": 0.0,
+        "mean_sensitivity": 1.0,
+        "mean_specificity": 1.0
+      },
+      "per_case_results": [
+        {
+          "image_path": "datasets\\brain_mri\\BraTS\\raw\\BraTS2023_00001_t1gd.png",
+          "dice_coefficient": 1.0,
+          "hausdorff_distance_px": 0.0,
+          "sensitivity": 1.0,
+          "specificity": 1.0,
+          "tumor_detected": false,
+          "tumor_type": null
+        }
+      ]
+    },
+    "ecg": {
+      "model_name": "ECG1DResNet",
+      "total_evaluated_samples": 3,
+      "macro_metrics": {
+        "macro_auroc": 1.0,
+        "macro_f1_score": 0.381
+      },
+      "per_class_metrics": {
+        "Normal Sinus Rhythm": {
+          "auroc": 1.0,
+          "sensitivity": 1.0,
+          "recall": 1.0,
+          "specificity": 1.0,
+          "precision": 1.0,
+          "f1_score": 1.0,
+          "support": 1
+        },
+        "Atrial Fibrillation": {
+          "auroc": 1.0,
+          "sensitivity": 1.0,
+          "recall": 1.0,
+          "specificity": 0.5,
+          "precision": 0.5,
+          "f1_score": 0.6667,
+          "support": 1
+        },
+        "Sinus Tachycardia": {
+          "auroc": 1.0,
+          "sensitivity": 1.0,
+          "recall": 1.0,
+          "specificity": 1.0,
+          "precision": 1.0,
+          "f1_score": 1.0,
+          "support": 1
+        },
+        "Sinus Bradycardia": {
+          "auroc": "N/A",
+          "sensitivity": 0.0,
+          "recall": 0.0,
+          "specificity": 1.0,
+          "precision": 0.0,
+          "f1_score": 0.0,
+          "support": 0
+        },
+        "Myocardial Infarction / Ischemia": {
+          "auroc": "N/A",
+          "sensitivity": 0.0,
+          "recall": 0.0,
+          "specificity": 1.0,
+          "precision": 0.0,
+          "f1_score": 0.0,
+          "support": 0
+        },
+        "Conduction Disturbance": {
+          "auroc": "N/A",
+          "sensitivity": 0.0,
+          "recall": 0.0,
+          "specificity": 0.0,
+          "precision": 0.0,
+          "f1_score": 0.0,
+          "support": 0
+        },
+        "Ventricular Arrhythmia": {
+          "auroc": "N/A",
+          "sensitivity": 0.0,
+          "recall": 0.0,
+          "specificity": 1.0,
+          "precision": 0.0,
+          "f1_score": 0.0,
+          "support": 0
+        }
+      }
+    },
+    "lab_ocr": {
+      "total_ground_truth_tests": 2,
+      "total_extracted_tests": 2,
+      "metrics": {
+        "ocr_character_accuracy": 1.0,
+        "character_error_rate": 0.0,
+        "field_level_extraction_accuracy": 1.0,
+        "exact_match_accuracy": 1.0,
+        "extraction_error_rate": 0.0
+      }
+    }
+  }
+}

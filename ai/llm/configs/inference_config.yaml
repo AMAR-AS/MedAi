@@ -1,0 +1,16 @@
+# MedReport AI - Inference Engine Configuration
+generation:
+  max_new_tokens: 512
+  temperature: 0.1 # Low temperature for factual clinical grounding
+  top_p: 0.9
+  repetition_penalty: 1.05
+  do_sample: false # Deterministic generation for report structure
+  pad_token_id: 151643 # Qwen pad token
+  eos_token_id: 151645 # <|im_end|>
+  
+runtime:
+  device: "auto" # CUDA on GPU / persistent server, CPU on local dev laptop
+  load_in_4bit: true # When running on CUDA GPU with bitsandbytes
+  offload_folder: "./offload"
+  timeout_seconds: 30
+

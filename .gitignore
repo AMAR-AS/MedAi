@@ -1,0 +1,97 @@
+# ==============================================================================
+# MedReport AI — Production .gitignore
+# ==============================================================================
+
+# Environment and Secrets
+.env
+.env.*
+.env.local
+!.env.example
+
+# Local Database & SQLite files
+*.sqlite
+*.sqlite3
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+medreport.db
+
+# Runtime Uploads & Logs
+/uploads/
+!/uploads/.gitkeep
+/storage/uploads/*
+!/storage/uploads/.gitkeep
+/storage/*.jsonl
+/storage/*.log
+*.log
+
+# Python Runtime & Bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+ENV/
+env/
+.pytest_cache/
+.coverage
+htmlcov/
+.ipynb_checkpoints/
+
+# Model Checkpoints & Large Binary Weights (>50MB)
+*.pt
+*.pth
+*.onnx
+*.safetensors
+*.bin
+*.h5
+*.tflite
+/artifacts/checkpoints/*
+/artifacts/exported_models/*
+!/artifacts/model_cards/
+storage/checkpoints/*
+!storage/checkpoints/.gitkeep
+ai/llm/artifacts/checkpoints/**/adapter_model.safetensors
+ai/llm/artifacts/checkpoints/**/tokenizer.json
+!ai/llm/artifacts/checkpoints/**/adapter_config.json
+!ai/llm/artifacts/checkpoints/**/adapter_metadata.json
+!ai/llm/artifacts/checkpoints/**/tokenizer_config.json
+!ai/llm/artifacts/checkpoints/**/chat_template.jinja
+!ai/llm/artifacts/checkpoints/**/README.md
+
+# Archives and Compressed Files
+*.tar
+*.tar.gz
+*.gz
+*.zip
+*.rar
+*.7z
+
+# Downloaded Raw Benchmark Datasets (Acquired on-demand via scripts/acquire_authentic_datasets.py)
+/datasets/real/
+/datasets/**/raw/*
+/datasets/**/processed/*
+!/datasets/**/raw/.gitkeep
+!/datasets/**/dataset_card.md
+!/datasets/**/splits/*.csv
+!/datasets/*.csv
+!/datasets/manifests/
+
+# Frontend Build & Node Modules
+node_modules/
+dist/
+build/
+.npm/
+
+# IDE, OS, and Editor Metadata
+.DS_Store
+Thumbs.db
+desktop.ini
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Tooling and Agent Scratch
+.superpowers/

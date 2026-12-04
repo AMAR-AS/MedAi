@@ -1,0 +1,274 @@
+================================================================================
+MedReport AI — DETAILED UPGRADES vs ORIGINAL medAi.zip
+================================================================================
+Generated: 2026-11-15
+Scope: Everything changed after the first uploaded project archive.
+Intended use remains RESEARCH ONLY — not a medical device.
+
+================================================================================
+1. MODEL / AI ENGINES
+================================================================================
+
+CHEST X-RAY
+  Original : TorchXRayVision DenseNet-121 (already real pretrained)
+  Current  : Same real engine; lazy-loaded so API can boot without
+             hard-failing on missing heavy imports during light tests
+
+BRAIN MRI
+  Original : Demo / untrained / seed-42 style U-Net behavior; overstated
+             BraTS claims in places
+  Current  : Official MONAI BraTS 2018 SegResNet weights from bundle
+             brats_mri_segmentation (model.pt under storage/checkpoints/
+             brats_bundle/)
+  Inputs   : Single PNG/JPG/NIfTI still supported (4-channel pseudo-volume)
+             PLUS true multi-modal path: T1c, T1, T2, FLAIR
+  API      : POST /api/examinations/{id}/upload-mri-multimodal
+  UI       : Four-channel file pickers + "Run BraTS multi-modal MRI"
+  Response : inference_mode, brats_weights_loaded, input_mode
+             (multimodal_brats vs single_slice_or_volume), brats_regions
+
+ECG
+  Original : Checkpoint + mixed confidence claims
+  Current  : Same engine stack + verification scripts and held-out-style
+             metrics on manual_testing_pack CSVs
+             scripts/evaluate_ecg.py
+             scripts/evaluate_ecg_heldout.py
+             reports/ecg_heldout_metrics.json
+
+LABORATORY
+  Original : EasyOCR + rules (real)
+  Current  : Same real OCR path
+
+LLM / REPORTS
+  Original : Qwen + LoRA described; often fell back to templates silently
+  Current  : Product default = template + RAG + QA agent
+             LLM_MODE=template
+             LoRA only if adapter_config.json AND weight files exist
+             ai/llm/OPTIONAL_LORA.md documents optional path
+
+================================================================================
+2. CLINICAL SAFETY AND WORKFLOW GATES
+================================================================================
+
+PDF EXPORT
+  Original : Could error or export without strict approval
+  Current  : HARD GATE — only reports with status == APPROVED export
+             HTTP 403 otherwise with clear message
+
+NULL PATIENT ON PDF
+  Original : AttributeError NoneType.full_name (runtime crash you hit)
+  Current  : Null-safe patient/exam handling; "Unknown Patient" fallbacks
+
+APPROVAL ROLES
+  Original : Soft / demo-friendly
+  Current  : RBAC — RADIOLOGIST, CARDIOLOGIST, ATTENDING, CMO can approve
+             CLINICAL_RESEARCHER cannot approve
+
+UNCERTAINTY / HONESTY IN UI
+  Original : Partial
+  Current  : Per-result badges: uncertainty, low quality, BraTS mode,
+             Real DenseNet, ECG research, OCR
+
+PHYSICIAN REVIEW PROTOCOL
+  Original : Implicit "doctor in the loop"
+  Current  : API GET/POST /api/review-protocol/checklist|complete
+             Frontend PhysicianReviewChecklist component
+             Required items audited to audit log
+
+DISCLAIMERS
+  Original : Scattered in docs
+  Current  : API health intended_use/disclaimer; header
+             X-MedReport-Research-Only: true
+
+================================================================================
+3. SECURITY
+================================================================================
+
+  Original                          Current
+  --------------------------------  ------------------------------------------
+  Login existed                     JWT + require_authenticated
+  Many routes effectively open      require_write_role on mutations
+  Always demo user fallback         AUTH_ENFORCE=true disables anonymous user
+  Hardcoded prototype SECRET_KEY    Env SECRET_KEY; password overrides via env
+  No rate limiting                  Per-IP rate limit middleware
+  Minimal headers                   nosniff, X-Frame-Options DENY, research header
+  Light audit                       Login, edit, approve, PDF export, review logged
+
+Protected writes now include:
+  - create patient
+  - create examination
+  - upload modality
+  - generate report
+  - edit report
+
+================================================================================
+4. BACKEND / API SURFACE
+================================================================================
+
+NEW OR UPGRADED
+  - Health payload with per-modality status map (v2.0 research posture)
+  - MRI multi-modal upload endpoint
+  - Review protocol endpoints
+  - Reports approve/export/audit tightened
+  - Lazy AI service imports (xray, mri, ecg, lab)
+
+CONFIG ADDITIONS
+  - AUTH_ENFORCE
+  - CORS_ORIGINS
+  - RATE_LIMIT_REQUESTS / RATE_LIMIT_WINDOW_SEC
+  - LLM_MODE (template | lora)
+
+================================================================================
+5. DATA LAYER
+================================================================================
+
+  Original : SQLite create_all on startup
+  Current  :
+    - SQLite still works for local demo
+    - PostgreSQL service in docker-compose.yml
+    - Alembic migrations: backend/alembic/ + 001_initial_schema.py
+    - Backup script: infra/backup_postgres.sh
+    - Helper: scripts/use_postgres.sh
+    - Example env: .env.postgres.example
+    - Foreign keys with ON DELETE CASCADE
+    - Indexed patient_id / examination_id
+
+================================================================================
+6. FRONTEND (REACT)
+================================================================================
+
+NEW FILES
+  - frontend/src/auth.js
+  - frontend/src/components/LoginModal.jsx
+  - frontend/src/components/ModalityBadges.jsx
+  - frontend/src/components/PhysicianReviewChecklist.jsx
+
+UPGRADED
+  - Navbar: login/logout + role display
+  - App.jsx: axios auth interceptor, health badges, multi-modal MRI strip
+  - ModalityViewer: uncertainty / BraTS / engine badges
+  - File accept types include .nii / .nii.gz for MRI
+
+================================================================================
+7. EVALUATION, TESTS, CI
+================================================================================
+
+NEW SCRIPTS
+  - scripts/evaluate_all.py
+      -> reports/held_out_metrics_ci.json
+  - scripts/evaluate_ecg.py
+  - scripts/evaluate_ecg_heldout.py
+      -> reports/ecg_heldout_metrics.json
+
+NEW TESTS
+  - tests/conftest.py
+  - tests/test_smoke_health_and_auth.py
+      (health, login, PDF requires APPROVED)
+  - tests/test_review_protocol.py
+  - tests/test_pdf_gate_and_health_modalities.py
+
+CI
+  - .github/workflows/ci.yml (smoke pytest job)
+
+STATUS
+  - Expanded light smoke set: 5 tests passing in development environment
+  - Full original heavy suite may still need complete ML deps on your machine
+
+================================================================================
+8. DOCUMENTATION LAYOUT
+================================================================================
+
+  Original : docs/ with mixed / optimistic model claims
+  Current  : updated_docs/ parallel authoritative set for comparison
+             STATUS.md, MODEL_INVENTORY.md, SECURITY.md,
+             CLINICAL_SAFETY.md, ARCHITECTURE.md, API_FLOW.md,
+             UPGRADE_CHANGELOG.md, 00_README.md
+             Root STATUS.md points to updated_docs/ as source of truth for v2
+
+================================================================================
+9. BUGS FIXED FROM YOUR RUNTIME (POST-ORIGINAL)
+================================================================================
+
+  1. ModuleNotFoundError: pydantic_settings
+     -> dependency/config fixed
+
+  2. PDF export AttributeError: NoneType has no attribute full_name
+     -> null-safe patient handling + APPROVED gate
+
+  3. Test collection / import failures pulling full AI stack
+     -> lazy service imports + smoke tests that do not need GPU models
+
+  4. MRI presented as trained BraTS without official weights
+     -> official MONAI BraTS SegResNet bundle integrated
+
+  5. Over-claimed LLM LoRA "active" when adapter missing
+     -> is_adapter_installed requires real weight files; template is product path
+
+================================================================================
+10. WHAT DID NOT BECOME A CLINICAL PRODUCT
+================================================================================
+
+  - Still NOT FDA/CE cleared
+  - Single-slice MRI is not full clinical multi-modal 3D BraTS unless
+    you supply T1c/T1/T2/FLAIR
+  - ECG verification is operational on package assets, not official
+    PTB-XL challenge leaderboard
+  - LoRA weights are not shipped
+  - Postgres is optional; SQLite remains default for simple local runs
+  - Full original pytest matrix may need full torch/monai/easyocr install
+
+================================================================================
+11. FILES / FOLDERS THAT MARK "NOT THE FIRST VERSION"
+================================================================================
+
+  storage/checkpoints/brats_bundle/
+  ai/brain_mri/inference/pipeline.py
+  ai/brain_mri/preprocessing/transforms.py   (multi-modal loader)
+  backend/app/core/security.py
+  backend/app/core/config.py
+  backend/app/main.py
+  backend/app/api/reports.py
+  backend/app/api/review_protocol.py
+  backend/app/api/examinations.py            (multi-modal MRI route)
+  backend/app/services/xray_service.py       (lazy)
+  backend/app/services/mri_service.py        (lazy + channels)
+  backend/app/services/ecg_service.py        (lazy)
+  backend/app/services/lab_service.py        (lazy)
+  backend/alembic/
+  docker-compose.yml
+  infra/backup_postgres.sh
+  scripts/evaluate_all.py
+  scripts/evaluate_ecg.py
+  scripts/evaluate_ecg_heldout.py
+  scripts/use_postgres.sh
+  frontend/src/auth.js
+  frontend/src/components/LoginModal.jsx
+  frontend/src/components/ModalityBadges.jsx
+  frontend/src/components/PhysicianReviewChecklist.jsx
+  frontend/src/components/Navbar.jsx
+  frontend/src/App.jsx
+  frontend/src/components/ModalityViewer.jsx
+  updated_docs/
+  tests/test_smoke_health_and_auth.py
+  tests/test_review_protocol.py
+  tests/test_pdf_gate_and_health_modalities.py
+  .github/workflows/ci.yml
+  .env.postgres.example
+  ai/llm/OPTIONAL_LORA.md
+
+================================================================================
+12. ONE-LINE DIFF
+================================================================================
+
+  Original zip = strong multimodal demo architecture, real CXR/OCR,
+  weak MRI truthfulness, soft safety, weak auth enforcement, SQLite-first.
+
+  Current tree = same architecture PLUS official BraTS weights, multi-modal
+  MRI path, approve-before-PDF, JWT/RBAC/rate limits/audit, frontend login
+  and honesty badges, physician review protocol, Postgres+Alembic+backup
+  path, evaluation scripts, and green smoke tests — still a research
+  platform, not a cleared clinical device.
+
+================================================================================
+END OF FILE
+================================================================================

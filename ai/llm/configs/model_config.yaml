@@ -1,0 +1,31 @@
+# MedReport AI - LLM Model Configuration
+model:
+  model_id: "Qwen/Qwen3-4B"
+  revision: "main"
+  trust_remote_code: true
+  torch_dtype: "bfloat16" # Auto-falls back to float16 on T4
+  device_map: "auto"
+
+quantization:
+  enabled: true
+  method: "bitsandbytes_4bit"
+  load_in_4bit: true
+  bnb_4bit_quant_type: "nf4"
+  bnb_4bit_use_double_quant: true
+  bnb_4bit_compute_dtype: "bfloat16"
+
+tokenizer:
+  use_fast: true
+  padding_side: "right"
+  add_eos_token: true
+  chat_template: "chatml" # Official Qwen ChatML
+  enable_thinking: false # Report synthesis targets direct, structured JSON without hidden CoT
+
+fallback_models:
+  - id: "Qwen/Qwen2.5-3B-Instruct"
+    vram_requirement_gb: 4.2
+  - id: "Qwen/Qwen2.5-1.5B-Instruct"
+    vram_requirement_gb: 2.8
+  - id: "Qwen/Qwen2.5-7B-Instruct"
+    vram_requirement_gb: 7.5
+

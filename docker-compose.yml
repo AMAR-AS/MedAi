@@ -1,0 +1,74 @@
+services:
+  db:
+    image: postgres:16-alpine
+    container_name: medreport-db
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: medreport
+      POSTGRES_PASSWORD: medreport_dev_change_me
+      POSTGRES_DB: medreport
+    ports:
+      - "5432:5432"
+    volumes:
+      - medreport_pgdata:/var/lib/postgresql/data
+      - ./infra/backups:/backups
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U medreport -d medreport"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+    networks:
+      - medreport-network
+
+  backend:
+    build:
+      context: .
+      dockerfile: infra/Dockerfile.backend
+    container_name: medreport-backend
+    restart: unless-stopped
+    ports:
+      - "8000:8000"
+    environment:
+      - PROJECT_NAME=MedReport AI
+      - API_V1_STR=/api
+      - DATABASE_URL=postgresql+psycopg2://medreport:medreport_dev_change_me@db:5432/medreport
+      - UPLOAD_DIR=/app/storage/uploads
+      - AUDIT_LOG_FILE=/app/storage/audit_log.jsonl
+      - SECRET_KEY=${SECRET_KEY:-medreport-ai-production-secret-change-in-env-2026}
+      - AUTH_ENFORCE=${AUTH_ENFORCE:-false}
+      - CORS_ORIGINS=${CORS_ORIGINS:-*}
+    volumes:
+      - ./storage:/app/storage
+    depends_on:
+      db:
+        condition: service_healthy
+    healthcheck:
+      test: ["CMD-SHELL", "python -c \"import urllib.request; urllib.request.urlopen('http://localhost:8000/api/health')\" || exit 1"]
+      interval: 15s
+      timeout: 5s
+      retries: 3
+      start_period: 20s
+    networks:
+      - medreport-network
+
+  frontend:
+    build:
+      context: ./frontend
+      dockerfile: Dockerfile
+    container_name: medreport-frontend
+    restart: unless-stopped
+    ports:
+      - "5173:80"
+      - "80:80"
+    depends_on:
+      backend:
+        condition: service_healthy
+    networks:
+      - medreport-network
+
+networks:
+  medreport-network:
+    driver: bridge
+
+volumes:
+  medreport_pgdata:

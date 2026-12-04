@@ -1,0 +1,1424 @@
+{
+  "manifest_version": "2.0.0",
+  "generated_at_utc": "2026-11-07T08:30:52.657935+00:00",
+  "storage_root": "datasets/real",
+  "datasets": {
+    "ptb_xl": {
+      "dataset_name": "PTB-XL: A Large Publicly Available Electrocardiography Dataset",
+      "modality": "12-Lead Electrocardiography (ECG)",
+      "version": "1.0.3",
+      "official_source": "https://physionet.org/content/ptb-xl/1.0.3/",
+      "license": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
+      "citation": "Wagner, P., Strodthoff, N., Bousseljot, R. D., et al. PTB-XL, a large publicly available electrocardiography dataset. Scientific Data 7, 154 (2020). DOI: 10.1038/s41597-020-0386-4",
+      "access_conditions": "Open research access under PhysioNet DUA / CC BY 4.0",
+      "expected_format": "WFDB 16-bit format (.hea header + .dat binary signal)",
+      "status": "VERIFIED",
+      "total_files": 64,
+      "total_size_bytes": 15641779,
+      "total_size_mb": 14.92,
+      "records_count": 30,
+      "sampling_rate_hz": 100,
+      "leads_count": 12,
+      "verification_details": {
+        "dataset_name": "PTB-XL",
+        "version": "1.0.3",
+        "verification_timestamp_utc": "2026-11-07T08:30:51.934681+00:00",
+        "status": "VERIFIED",
+        "metadata_verified": true,
+        "total_expected_records": 20,
+        "verified_records_count": 20,
+        "failed_records_count": 0,
+        "record_details": [
+          {
+            "ecg_id": 6000,
+            "record_name": "06000_lr",
+            "hea_exists": true,
+            "dat_exists": true,
+            "valid": true,
+            "issues": [],
+            "hea_sha256": "263923e4a591f6db41f2258aef4c43e7f6325e2e92f602e3b97f56892b745d7f",
+            "dat_sha256": "727064218a86c90481e86f0e089db2debacd277b4ac5e1c34335f84a3c89982d",
+            "hea_official_match": true,
+            "dat_official_match": true,
+            "sampling_rate_hz": 100,
+            "num_leads": 12,
+            "num_samples": 1000,
+            "duration_sec": 10.0,
+            "lead_names": [
+              "I",
+              "II",
+              "III",
+              "AVR",
+              "AVL",
+              "AVF",
+              "V1",
+              "V2",
+              "V3",
+              "V4",
+              "V5",
+              "V6"
+            ],
+            "patient_age": 59.0,
+            "patient_sex": "1",
+            "scp_codes": "{'NORM': 100.0, 'NT_': 0.0, 'SR': 0.0}"
+          },
+          {
+            "ecg_id": 6001,
+            "record_name": "06001_lr",
+            "hea_exists": true,
+            "dat_exists": true,
+            "valid": true,
+            "issues": [],
+            "hea_sha256": "66bb1c8265b1aeaa2b15b37c3482e9f5a2112dc73b599fcd0c34ba7eb5aed80b",
+            "dat_sha256": "3a23067d7ce416a7b4d3a9a3425272537240f9d0f134549e7f1d9a3c4446f39b",
+            "hea_official_match": true,
+            "dat_official_match": true,
+            "sampling_rate_hz": 100,
+            "num_leads": 12,
+            "num_samples": 1000,
+            "duration_sec": 10.0,
+            "lead_names": [
+              "I",
+              "II",
+              "III",
+              "AVR",
+              "AVL",
+              "AVF",
+              "V1",
+              "V2",
+              "V3",
+              "V4",
+              "V5",
+              "V6"
+            ],
+            "patient_age": 78.0,
+            "patient_sex": "1",
+            "scp_codes": "{'NST_': 100.0, 'SR': 0.0}"
+          },
+          {
+            "ecg_id": 6002,
+            "record_name": "06002_lr",
+            "hea_exists": true,
+            "dat_exists": true,
+            "valid": true,
+            "issues": [],
+            "hea_sha256": "d07126b9cad8305a009f172a1e316a7e161248f5086e809cafd9b1c1aea0da2d",
+            "dat_sha256": "cddca95a9901ead0be6099c26984daafe478e6191d31d646e85da427b896a70e",
+            "hea_official_match": true,
+            "dat_official_match": true,
+            "sampling_rate_hz": 100,
+            "num_leads": 12,
+            "num_samples": 1000,
+            "duration_sec": 10.0,
+            "lead_names": [
+              "I",
+              "II",
+              "III",
+              "AVR",
+              "AVL",
+              "AVF",
+              "V1",
+              "V2",
+              "V3",
+              "V4",
+              "V5",
+              "V6"
+            ],
+            "patient_age": 29.0,
+            "patient_sex": "0",
+            "scp_codes": "{'NORM': 100.0, 'IRBBB': 100.0, 'SBRAD': 0.0}"
+          },
+          {
+            "ecg_id": 6003,
+            "record_name": "06003_lr",
+            "hea_exists": true,
+            "dat_exists": true,
+            "valid": true,
+            "issues": [],
+            "hea_sha256": "f2f4ab68ccb4faad04fb6a8c76b4246f8e2630c5fbe81d7421f10c0d9cd4bbf4",
+            "dat_sha256": "adc318dc6631bcadab97abfe3c6c5456fb46e9911452291dc1334f9b61923342",
+            "hea_official_match": true,
+            "dat_official_match": true,
+            "sampling_rate_hz": 100,
+            "num_leads": 12,
+            "num_samples": 1000,
+            "duration_sec": 10.0,
+            "lead_names": [
+              "I",
+              "II",
+              "III",
+              "AVR",
+              "AVL",
+              "AVF",
+              "V1",
+              "V2",
+              "V3",
+              "V4",
+              "V5",
+              "V6"
+            ],
+            "patient_age": 46.0,
+            "patient_sex": "1",
+            "scp_codes": "{'NORM': 80.0, 'STACH': 0.0}"
+          },
+          {
+            "ecg_id": 6004,
+            "record_name": "06004_lr",
+            "hea_exists": true,
+            "dat_exists": true,
+            "valid": true,
+            "issues": [],
+            "hea_sha256": "d29ba83b3db9ce56da135594ac7167cc6a32222072d6b01ef561770a74c5148d",
+            "dat_sha256": "91d5f22a09b56e5499b9de78b7c748355d4f56c3af3c32009d8bf1d49f40177a",
+            "hea_official_match": true,
+            "dat_official_match": true,
+            "sampling_rate_hz": 100,
+            "num_leads": 12,
+            "num_samples": 1000,
+            "duration_sec": 10.0,
+            "lead_names": [
+              "I",
+              "II",
+              "III",
+              "AVR",
+              "AVL",
+              "AVF",
+              "V1",
+              "V2",
+              "V3",
+              "V4",
+              "V5",
+              "V6"
+            ],
+            "patient_age": 28.0,
+            "patient_sex": "0",
+            "scp_codes": "{'NORM': 100.0, 'SR': 0.0}"
+          },
+          {
+            "ecg_id": 6005,
+            "record_name": "06005_lr",
+            "hea_exists": true,
+            "dat_exists": true,
+            "valid": true,
+            "issues": [],
+            "hea_sha256": "1f74e04a4c5d519501fb5708f7dff3728d38617b39d1ba7fe320e5043aa3d754",
+            "dat_sha256": "aa49ac48c7c25b53271b4bfcd64afbe02ea2f9d98559706c56c70d541f404824",
+            "hea_official_match": true,
+            "dat_official_match": true,
+            "sampling_rate_hz": 100,
+            "num_leads": 12,
+            "num_samples": 1000,
+            "duration_sec": 10.0,
+            "lead_names": [
+              "I",
+              "II",
+              "III",
+              "AVR",
+              "AVL",
+              "AVF",
+              "V1",
+              "V2",
+              "V3",
+              "V4",
+              "V5",
+              "V6"
+            ],
+            "patient_age": 72.0,
+            "patient_sex": "1",
+            "scp_codes": "{'NORM': 15.0, 'SR': 0.0}"
+          },
+          {
+            "ecg_id": 6006,
+            "record_name": "06006_lr",
+            "hea_exists": true,
+            "dat_exists": true,
+            "valid": true,
+            "issues": [],
+            "hea_sha256": "5ce6ebfeb8e409d25b9c7a5408e0f7a10f7f54fe6ca75eaf79e3bc6e5686bb87",
+            "dat_sha256": "d5ea3e8c039a5a8eafc5b013bdb609b329526686b23f4406801fc4303a5dfa10",
+            "hea_official_match": true,
+            "dat_official_match": true,
+            "sampling_rate_hz": 100,
+            "num_leads": 12,
+            "num_samples": 1000,
+            "duration_sec": 10.0,
+            "lead_names": [
+              "I",
+              "II",
+              "III",
+              "AVR",
+              "AVL",
+              "AVF",
+              "V1",
+              "V2",
+              "V3",
+              "V4",
+              "V5",
+              "V6"
+            ],
+            "patient_age": 54.0,
+            "patient_sex": "1",
+            "scp_codes": "{'NORM': 100.0, 'SR': 0.0}"
+          },
+          {
+            "ecg_id": 6007,
+            "record_name": "06007_lr",
+            "hea_exists": true,
+            "dat_exists": true,
+            "valid": true,
+            "issues": [],
+            "hea_sha256": "ced666614bb1c4773b9ca97a0c0097420921f7543461570f1de7b96dc5ec4cfc",
+            "dat_sha256": "7c19745d166192219a3f0958ed4e3348dbe37bfbe59595c907a2a0b78eeaa84b",
+            "hea_official_match": true,
+            "dat_official_match": true,
+            "sampling_rate_hz": 100,
+            "num_leads": 12,
+            "num_samples": 1000,
+            "duration_sec": 10.0,
+            "lead_names": [
+              "I",
+              "II",
+              "III",
+              "AVR",
+              "AVL",
+              "AVF",
+              "V1",
+              "V2",
+              "V3",
+              "V4",
+              "V5",
+              "V6"
+            ],
+            "patient_age": 19.0,
+            "patient_sex": "0",
+            "scp_codes": "{'NORM': 100.0, 'SR': 0.0}"
+          },
+          {
+            "ecg_id": 6008,
+            "record_name": "06008_lr",
+            "hea_exists": true,
+            "dat_exists": true,
+            "valid": true,
+            "issues": [],
+            "hea_sha256": "055f1d5f13ae654c58cce93c0b6fa60c22496fdbfcaabf0a982632445b7a11e8",
+            "dat_sha256": "4c8af6b5a96095afb4c850c87d02673a8baca629eb54122cd95b9512bf8c6c65",
+            "hea_official_match": true,
+            "dat_official_match": true,
+            "sampling_rate_hz": 100,
+            "num_leads": 12,
+            "num_samples": 1000,
+            "duration_sec": 10.0,
+            "lead_names": [
+              "I",
+              "II",
+              "III",
+              "AVR",
+              "AVL",
+              "AVF",
+              "V1",
+              "V2",
+              "V3",
+              "V4",
+              "V5",
+              "V6"
+            ],
+            "patient_age": 47.0,
+            "patient_sex": "1",
+            "scp_codes": "{'NORM': 100.0, 'SR': 0.0}"
+          },
+          {
+            "ecg_id": 6009,
+            "record_name": "06009_lr",
+            "hea_exists": true,
+            "dat_exists": true,
+            "valid": true,
+            "issues": [],
+            "hea_sha256": "94ef5c56be7138a6384a427d050a2458693257eddb19e49b8acd69335432e21a",
+            "dat_sha256": "9f6ede122968bfec6a0f350d480182db06ead3d6acce843b0e540f77e4ca2a04",
+            "hea_official_match": true,
+            "dat_official_match": true,
+            "sampling_rate_hz": 100,
+            "num_leads": 12,
+            "num_samples": 1000,
+            "duration_sec": 10.0,
+            "lead_names": [
+              "I",
+              "II",
+              "III",
+              "AVR",
+              "AVL",
+              "AVF",
+              "V1",
+              "V2",
+              "V3",
+              "V4",
+              "V5",
+              "V6"
+            ],
+            "patient_age": 61.0,
+            "patient_sex": "1",
+            "scp_codes": "{'NORM': 100.0, 'SR': 0.0}"
+          },
+          {
+            "ecg_id": 6010,
+            "record_name": "06010_lr",
+            "hea_exists": true,
+            "dat_exists": true,
+            "valid": true,
+            "issues": [],
+            "hea_sha256": "0b5862349b6e671abb6b25892182bdad08d404e936545b54d511ee125e0eabd7",
+            "dat_sha256": "91c0f7ac5a01095e26a376ef1ec803cce4f27ae25fb0eb9cf1e3ef5f5662fcaa",
+            "hea_official_match": true,
+            "dat_official_match": true,
+            "sampling_rate_hz": 100,
+            "num_leads": 12,
+            "num_samples": 1000,
+            "duration_sec": 10.0,
+            "lead_names": [
+              "I",
+              "II",
+              "III",
+              "AVR",
+              "AVL",
+              "AVF",
+              "V1",
+              "V2",
+              "V3",
+              "V4",
+              "V5",
+              "V6"
+            ],
+            "patient_age": 64.0,
+            "patient_sex": "1",
+            "scp_codes": "{'NORM': 80.0, 'SR': 0.0}"
+          },
+          {
+            "ecg_id": 6011,
+            "record_name": "06011_lr",
+            "hea_exists": true,
+            "dat_exists": true,
+            "valid": true,
+            "issues": [],
+            "hea_sha256": "4b543a92d9184a9c934b2a0ef8cb58ea0ea64814fac97278329240195b178bc2",
+            "dat_sha256": "4ee626cf4e04b083bcba66e6bf444489343429900558bdbdfcdc5f65c5c5a3d4",
+            "hea_official_match": true,
+            "dat_official_match": true,
+            "sampling_rate_hz": 100,
+            "num_leads": 12,
+            "num_samples": 1000,
+            "duration_sec": 10.0,
+            "lead_names": [
+              "I",
+              "II",
+              "III",
+              "AVR",
+              "AVL",
+              "AVF",
+              "V1",
+              "V2",
+              "V3",
+              "V4",
+              "V5",
+              "V6"
+            ],
+            "patient_age": 80.0,
+            "patient_sex": "1",
+            "scp_codes": "{'ILMI': 100.0, 'ASMI': 100.0, 'SR': 0.0}"
+          },
+          {
+            "ecg_id": 6012,
+            "record_name": "06012_lr",
+            "hea_exists": true,
+            "dat_exists": true,
+            "valid": true,
+            "issues": [],
+            "hea_sha256": "71cb2befd3486c0b7d60f1c0e6a03fb8b6e4058a030c0c1027b40625ff07a017",
+            "dat_sha256": "8953e3bd242f8567809fc2ec883d4a9d49191d9ae714f092e6fc0f2eb88e71d3",
+            "hea_official_match": true,
+            "dat_official_match": true,
+            "sampling_rate_hz": 100,
+            "num_leads": 12,
+            "num_samples": 1000,
+            "duration_sec": 10.0,
+            "lead_names": [
+              "I",
+              "II",
+              "III",
+              "AVR",
+              "AVL",
+              "AVF",
+              "V1",
+              "V2",
+              "V3",
+              "V4",
+              "V5",
+              "V6"
+            ],
+            "patient_age": 53.0,
+            "patient_sex": "0",
+            "scp_codes": "{'NORM': 100.0, 'PVC': 100.0, 'SR': 0.0}"
+          },
+          {
+            "ecg_id": 6013,
+            "record_name": "06013_lr",
+            "hea_exists": true,
+            "dat_exists": true,
+            "valid": true,
+            "issues": [],
+            "hea_sha256": "550ec01125c14bb5e4e7afc75d59f3ce9ee089c8f376347ab735d848dcb19bf9",
+            "dat_sha256": "63ee40dce6b38f14c540084216c7f449b312de4536aa9f191c2299345a89deec",
+            "hea_official_match": true,
+            "dat_official_match": true,
+            "sampling_rate_hz": 100,
+            "num_leads": 12,
+            "num_samples": 1000,
+            "duration_sec": 10.0,
+            "lead_names": [
+              "I",
+              "II",
+              "III",
+              "AVR",
+              "AVL",
+              "AVF",
+              "V1",
+              "V2",
+              "V3",
+              "V4",
+              "V5",
+              "V6"
+            ],
+            "patient_age": 86.0,
+            "patient_sex": "1",
+            "scp_codes": "{'NORM': 100.0, 'SR': 0.0}"
+          },
+          {
+            "ecg_id": 6014,
+            "record_name": "06014_lr",
+            "hea_exists": true,
+            "dat_exists": true,
+            "valid": true,
+            "issues": [],
+            "hea_sha256": "c492fa6c537164e6d88801c6c646d9df94e8d9b316ea770d0d850e92e3195ee7",
+            "dat_sha256": "3a69c9b7756b57f989d658e91a63aef4703104299524e72ba7997e9dbe925232",
+            "hea_official_match": true,
+            "dat_official_match": true,
+            "sampling_rate_hz": 100,
+            "num_leads": 12,
+            "num_samples": 1000,
+            "duration_sec": 10.0,
+            "lead_names": [
+              "I",
+              "II",
+              "III",
+              "AVR",
+              "AVL",
+              "AVF",
+              "V1",
+              "V2",
+              "V3",
+              "V4",
+              "V5",
+              "V6"
+            ],
+            "patient_age": 88.0,
+            "patient_sex": "1",
+            "scp_codes": "{'CLBBB': 100.0, 'NST_': 0.0, 'SR': 0.0}"
+          },
+          {
+            "ecg_id": 6015,
+            "record_name": "06015_lr",
+            "hea_exists": true,
+            "dat_exists": true,
+            "valid": true,
+            "issues": [],
+            "hea_sha256": "16b9b212ce6328dec0385a4d05c6bb7cdc23eaa3bb617062a46c431cacbf6a99",
+            "dat_sha256": "1e22893dc275d797afddcc32d14a349a80c7c0964a9af0835c649d874e57027b",
+            "hea_official_match": true,
+            "dat_official_match": true,
+            "sampling_rate_hz": 100,
+            "num_leads": 12,
+            "num_samples": 1000,
+            "duration_sec": 10.0,
+            "lead_names": [
+              "I",
+              "II",
+              "III",
+              "AVR",
+              "AVL",
+              "AVF",
+              "V1",
+              "V2",
+              "V3",
+              "V4",
+              "V5",
+              "V6"
+            ],
+            "patient_age": 84.0,
+            "patient_sex": "1",
+            "scp_codes": "{'ASMI': 100.0, 'IMI': 50.0, 'ISCAL': 100.0, 'INVT': 0.0, 'STD_': 0.0, 'SR': 0.0}"
+          },
+          {
+            "ecg_id": 6016,
+            "record_name": "06016_lr",
+            "hea_exists": true,
+            "dat_exists": true,
+            "valid": true,
+            "issues": [],
+            "hea_sha256": "fafa48a0605ecd9ed5dc815c75fa6415b230ebad28e8287ece16a206ef799813",
+            "dat_sha256": "52e28fb8d0318270b3645eb6cdf260fee40cad5abe658ddbeb8043d8c9db307c",
+            "hea_official_match": true,
+            "dat_official_match": true,
+            "sampling_rate_hz": 100,
+            "num_leads": 12,
+            "num_samples": 1000,
+            "duration_sec": 10.0,
+            "lead_names": [
+              "I",
+              "II",
+              "III",
+              "AVR",
+              "AVL",
+              "AVF",
+              "V1",
+              "V2",
+              "V3",
+              "V4",
+              "V5",
+              "V6"
+            ],
+            "patient_age": 66.0,
+            "patient_sex": "0",
+            "scp_codes": "{'NORM': 100.0, 'SR': 0.0}"
+          },
+          {
+            "ecg_id": 6017,
+            "record_name": "06017_lr",
+            "hea_exists": true,
+            "dat_exists": true,
+            "valid": true,
+            "issues": [],
+            "hea_sha256": "0b3e4ec9999693e5e7d7ce8046d9c2d5122d0032f92353162587ca0bfbd5dd48",
+            "dat_sha256": "8b5da5db1f390a62dfa0b626ef6ac382a080627948619fff8e0116604aa7c9b1",
+            "hea_official_match": true,
+            "dat_official_match": true,
+            "sampling_rate_hz": 100,
+            "num_leads": 12,
+            "num_samples": 1000,
+            "duration_sec": 10.0,
+            "lead_names": [
+              "I",
+              "II",
+              "III",
+              "AVR",
+              "AVL",
+              "AVF",
+              "V1",
+              "V2",
+              "V3",
+              "V4",
+              "V5",
+              "V6"
+            ],
+            "patient_age": 300.0,
+            "patient_sex": "1",
+            "scp_codes": "{'NDT': 100.0, 'LVH': 35.0, 'VCLVH': 0.0, 'STD_': 0.0, 'SR': 0.0}"
+          },
+          {
+            "ecg_id": 6018,
+            "record_name": "06018_lr",
+            "hea_exists": true,
+            "dat_exists": true,
+            "valid": true,
+            "issues": [],
+            "hea_sha256": "2ad4079a53f4da0e2c232938d917d44c7716caf6175d4485697da99395766914",
+            "dat_sha256": "60c33da082f14a37b8fa061ab2c2f3350574c77894a7bbab627fb9375ece1dc0",
+            "hea_official_match": true,
+            "dat_official_match": true,
+            "sampling_rate_hz": 100,
+            "num_leads": 12,
+            "num_samples": 1000,
+            "duration_sec": 10.0,
+            "lead_names": [
+              "I",
+              "II",
+              "III",
+              "AVR",
+              "AVL",
+              "AVF",
+              "V1",
+              "V2",
+              "V3",
+              "V4",
+              "V5",
+              "V6"
+            ],
+            "patient_age": 60.0,
+            "patient_sex": "0",
+            "scp_codes": "{'IMI': 15.0, 'LVH': 35.0, 'VCLVH': 0.0, 'QWAVE': 0.0, 'SR': 0.0}"
+          },
+          {
+            "ecg_id": 6019,
+            "record_name": "06019_lr",
+            "hea_exists": true,
+            "dat_exists": true,
+            "valid": true,
+            "issues": [],
+            "hea_sha256": "9f312674dcf39698d54087f99f2e3e0579dd537f7cfc79cf4c6577042bc13040",
+            "dat_sha256": "bbb44ddb7b9a00531875e195118231ded00f8891ebfacde9fad25447fc8d18ba",
+            "hea_official_match": true,
+            "dat_official_match": true,
+            "sampling_rate_hz": 100,
+            "num_leads": 12,
+            "num_samples": 1000,
+            "duration_sec": 10.0,
+            "lead_names": [
+              "I",
+              "II",
+              "III",
+              "AVR",
+              "AVL",
+              "AVF",
+              "V1",
+              "V2",
+              "V3",
+              "V4",
+              "V5",
+              "V6"
+            ],
+            "patient_age": 42.0,
+            "patient_sex": "0",
+            "scp_codes": "{'LVH': 100.0, 'SEHYP': 100.0, 'ISCIN': 100.0, 'QWAVE': 0.0, 'SR': 0.0}"
+          }
+        ],
+        "errors": [],
+        "database_records_total": 21799,
+        "scp_statements_total": 71
+      },
+      "files_sample": {
+        "LICENSE.txt": {
+          "relative_path": "datasets/real/ecg/PTB_XL/LICENSE.txt",
+          "size_bytes": 14842,
+          "sha256": "9a78e7f22742dde9f66ae235ec793ba2212019dc4d0ced75c4da09ced0b35fb2"
+        },
+        "ptbxl_database.csv": {
+          "relative_path": "datasets/real/ecg/PTB_XL/ptbxl_database.csv",
+          "size_bytes": 6594879,
+          "sha256": "7600de9c1b27d181d850b3c6038a35d7c3ddb6bb33b702e3a20252a6859d216b"
+        },
+        "scp_statements.csv": {
+          "relative_path": "datasets/real/ecg/PTB_XL/scp_statements.csv",
+          "size_bytes": 9720,
+          "sha256": "ad05b0b1fcae83bb1230755ad9cfc7c96f303feddc08a4a9ad5bdc9ca63bac8f"
+        },
+        "SHA256SUMS.txt": {
+          "relative_path": "datasets/real/ecg/PTB_XL/SHA256SUMS.txt",
+          "size_bytes": 8284204,
+          "sha256": "b7224b92b341511ec3ceb13dc6652079b2c36a06504bcb49506f157f51dc695d"
+        },
+        "00001_lr.dat": {
+          "relative_path": "datasets/real/ecg/PTB_XL/records100/00000/00001_lr.dat",
+          "size_bytes": 24000,
+          "sha256": "308012fb657e1eea29a86902a8576e2e173594bd16f11ec1f45c7445cec97572"
+        },
+        "00001_lr.hea": {
+          "relative_path": "datasets/real/ecg/PTB_XL/records100/00000/00001_lr.hea",
+          "size_bytes": 596,
+          "sha256": "051aa38ee3f530df1f2dd35ec097439a54befceef18c60d4157da2a5628aefbb"
+        },
+        "00002_lr.dat": {
+          "relative_path": "datasets/real/ecg/PTB_XL/records100/00000/00002_lr.dat",
+          "size_bytes": 24000,
+          "sha256": "b4c507d5e9b3350743b06ed3d91a33f35474b3ef873f09e1d7183fee44837346"
+        },
+        "00002_lr.hea": {
+          "relative_path": "datasets/real/ecg/PTB_XL/records100/00000/00002_lr.hea",
+          "size_bytes": 599,
+          "sha256": "031eafd383317f3849f8c9737ae15ab0ad817dbf3669dabb377df5367cfaa74b"
+        },
+        "00003_lr.dat": {
+          "relative_path": "datasets/real/ecg/PTB_XL/records100/00000/00003_lr.dat",
+          "size_bytes": 24000,
+          "sha256": "8c6225e80417c1948dbab7ed263d45cf72dca02e60b55605f1664b63da313225"
+        },
+        "00003_lr.hea": {
+          "relative_path": "datasets/real/ecg/PTB_XL/records100/00000/00003_lr.hea",
+          "size_bytes": 601,
+          "sha256": "bf945bde6cc08d92c76359a2bab8db39ec15fe78ac4d832724f8202de44b3af1"
+        },
+        "00004_lr.dat": {
+          "relative_path": "datasets/real/ecg/PTB_XL/records100/00000/00004_lr.dat",
+          "size_bytes": 24000,
+          "sha256": "2f712ca06ccccfc8078ea42d2ed14666f1735cf5114574c0e6dbcf293c72b667"
+        },
+        "00004_lr.hea": {
+          "relative_path": "datasets/real/ecg/PTB_XL/records100/00000/00004_lr.hea",
+          "size_bytes": 611,
+          "sha256": "db7331b3184a6e2286f5e03090a829e6c1c9aa958503888af538a57f1ec9c079"
+        },
+        "00005_lr.dat": {
+          "relative_path": "datasets/real/ecg/PTB_XL/records100/00000/00005_lr.dat",
+          "size_bytes": 24000,
+          "sha256": "b98bea6dae737218f8dce57ad474ac0e302c492839f76500888abfc6bbb9f35f"
+        },
+        "00005_lr.hea": {
+          "relative_path": "datasets/real/ecg/PTB_XL/records100/00000/00005_lr.hea",
+          "size_bytes": 605,
+          "sha256": "13c35c875d2a3b01f30d06bd5fa6276278add8ed9264604be84c540408b86204"
+        },
+        "00006_lr.dat": {
+          "relative_path": "datasets/real/ecg/PTB_XL/records100/00000/00006_lr.dat",
+          "size_bytes": 24000,
+          "sha256": "e7dd672327ab62a8b4ddd18f1d64206971dd2f6e241b3e1db8090f37196dba24"
+        },
+        "00006_lr.hea": {
+          "relative_path": "datasets/real/ecg/PTB_XL/records100/00000/00006_lr.hea",
+          "size_bytes": 607,
+          "sha256": "c719597f9d6366913f93c01232efdee965f295821213540d3358fc960d1d0c7d"
+        },
+        "00007_lr.dat": {
+          "relative_path": "datasets/real/ecg/PTB_XL/records100/00000/00007_lr.dat",
+          "size_bytes": 24000,
+          "sha256": "b0c676a5ff8446c2e551991caa02475fd07660aee5af5c017525b124f8d17cfc"
+        },
+        "00007_lr.hea": {
+          "relative_path": "datasets/real/ecg/PTB_XL/records100/00000/00007_lr.hea",
+          "size_bytes": 600,
+          "sha256": "491072de7fd9274872f743622fed02951e1f6cf49f5f46741038a94d749650ba"
+        },
+        "00008_lr.dat": {
+          "relative_path": "datasets/real/ecg/PTB_XL/records100/00000/00008_lr.dat",
+          "size_bytes": 24000,
+          "sha256": "8fbb29fe211d4fbfd718111c459efdcb6788bb5e9598a30961d98d54c7d490e7"
+        },
+        "00008_lr.hea": {
+          "relative_path": "datasets/real/ecg/PTB_XL/records100/00000/00008_lr.hea",
+          "size_bytes": 594,
+          "sha256": "76578466fc1fb3813652a5642380b7eafb23aa5ad88aa1acb7217eb9b1d05941"
+        },
+        "00009_lr.dat": {
+          "relative_path": "datasets/real/ecg/PTB_XL/records100/00000/00009_lr.dat",
+          "size_bytes": 24000,
+          "sha256": "025d88dbe60416c6658a514a5f7250f718c99da4c8acc2b989ed81c8cee865e8"
+        },
+        "00009_lr.hea": {
+          "relative_path": "datasets/real/ecg/PTB_XL/records100/00000/00009_lr.hea",
+          "size_bytes": 613,
+          "sha256": "469fb2b770a525fda47dca4a5f0215bded63738a2733e03deb5c5743f9874cdc"
+        },
+        "00010_lr.dat": {
+          "relative_path": "datasets/real/ecg/PTB_XL/records100/00000/00010_lr.dat",
+          "size_bytes": 24000,
+          "sha256": "64a407d42f60568f789cb301e839018050af2c6e57e57c3cd24f815ced86b525"
+        },
+        "00010_lr.hea": {
+          "relative_path": "datasets/real/ecg/PTB_XL/records100/00000/00010_lr.hea",
+          "size_bytes": 609,
+          "sha256": "d14f5366f996ae6fd7a34e233f80a9ed49db3cae87eea7679809674d9703052b"
+        },
+        "06000_lr.dat": {
+          "relative_path": "datasets/real/ecg/PTB_XL/records100/06000/06000_lr.dat",
+          "size_bytes": 24000,
+          "sha256": "727064218a86c90481e86f0e089db2debacd277b4ac5e1c34335f84a3c89982d"
+        },
+        "06000_lr.hea": {
+          "relative_path": "datasets/real/ecg/PTB_XL/records100/06000/06000_lr.hea",
+          "size_bytes": 597,
+          "sha256": "263923e4a591f6db41f2258aef4c43e7f6325e2e92f602e3b97f56892b745d7f"
+        },
+        "06001_lr.dat": {
+          "relative_path": "datasets/real/ecg/PTB_XL/records100/06000/06001_lr.dat",
+          "size_bytes": 24000,
+          "sha256": "3a23067d7ce416a7b4d3a9a3425272537240f9d0f134549e7f1d9a3c4446f39b"
+        },
+        "06001_lr.hea": {
+          "relative_path": "datasets/real/ecg/PTB_XL/records100/06000/06001_lr.hea",
+          "size_bytes": 605,
+          "sha256": "66bb1c8265b1aeaa2b15b37c3482e9f5a2112dc73b599fcd0c34ba7eb5aed80b"
+        },
+        "06002_lr.dat": {
+          "relative_path": "datasets/real/ecg/PTB_XL/records100/06000/06002_lr.dat",
+          "size_bytes": 24000,
+          "sha256": "cddca95a9901ead0be6099c26984daafe478e6191d31d646e85da427b896a70e"
+        },
+        "06002_lr.hea": {
+          "relative_path": "datasets/real/ecg/PTB_XL/records100/06000/06002_lr.hea",
+          "size_bytes": 603,
+          "sha256": "d07126b9cad8305a009f172a1e316a7e161248f5086e809cafd9b1c1aea0da2d"
+        },
+        "06003_lr.dat": {
+          "relative_path": "datasets/real/ecg/PTB_XL/records100/06000/06003_lr.dat",
+          "size_bytes": 24000,
+          "sha256": "adc318dc6631bcadab97abfe3c6c5456fb46e9911452291dc1334f9b61923342"
+        },
+        "06003_lr.hea": {
+          "relative_path": "datasets/real/ecg/PTB_XL/records100/06000/06003_lr.hea",
+          "size_bytes": 617,
+          "sha256": "f2f4ab68ccb4faad04fb6a8c76b4246f8e2630c5fbe81d7421f10c0d9cd4bbf4"
+        },
+        "06004_lr.dat": {
+          "relative_path": "datasets/real/ecg/PTB_XL/records100/06000/06004_lr.dat",
+          "size_bytes": 24000,
+          "sha256": "91d5f22a09b56e5499b9de78b7c748355d4f56c3af3c32009d8bf1d49f40177a"
+        },
+        "06004_lr.hea": {
+          "relative_path": "datasets/real/ecg/PTB_XL/records100/06000/06004_lr.hea",
+          "size_bytes": 604,
+          "sha256": "d29ba83b3db9ce56da135594ac7167cc6a32222072d6b01ef561770a74c5148d"
+        },
+        "06005_lr.dat": {
+          "relative_path": "datasets/real/ecg/PTB_XL/records100/06000/06005_lr.dat",
+          "size_bytes": 24000,
+          "sha256": "aa49ac48c7c25b53271b4bfcd64afbe02ea2f9d98559706c56c70d541f404824"
+        },
+        "06005_lr.hea": {
+          "relative_path": "datasets/real/ecg/PTB_XL/records100/06000/06005_lr.hea",
+          "size_bytes": 602,
+          "sha256": "1f74e04a4c5d519501fb5708f7dff3728d38617b39d1ba7fe320e5043aa3d754"
+        },
+        "06006_lr.dat": {
+          "relative_path": "datasets/real/ecg/PTB_XL/records100/06000/06006_lr.dat",
+          "size_bytes": 24000,
+          "sha256": "d5ea3e8c039a5a8eafc5b013bdb609b329526686b23f4406801fc4303a5dfa10"
+        },
+        "06006_lr.hea": {
+          "relative_path": "datasets/real/ecg/PTB_XL/records100/06000/06006_lr.hea",
+          "size_bytes": 609,
+          "sha256": "5ce6ebfeb8e409d25b9c7a5408e0f7a10f7f54fe6ca75eaf79e3bc6e5686bb87"
+        },
+        "06007_lr.dat": {
+          "relative_path": "datasets/real/ecg/PTB_XL/records100/06000/06007_lr.dat",
+          "size_bytes": 24000,
+          "sha256": "7c19745d166192219a3f0958ed4e3348dbe37bfbe59595c907a2a0b78eeaa84b"
+        },
+        "06007_lr.hea": {
+          "relative_path": "datasets/real/ecg/PTB_XL/records100/06000/06007_lr.hea",
+          "size_bytes": 609,
+          "sha256": "ced666614bb1c4773b9ca97a0c0097420921f7543461570f1de7b96dc5ec4cfc"
+        },
+        "06008_lr.dat": {
+          "relative_path": "datasets/real/ecg/PTB_XL/records100/06000/06008_lr.dat",
+          "size_bytes": 24000,
+          "sha256": "4c8af6b5a96095afb4c850c87d02673a8baca629eb54122cd95b9512bf8c6c65"
+        },
+        "06008_lr.hea": {
+          "relative_path": "datasets/real/ecg/PTB_XL/records100/06000/06008_lr.hea",
+          "size_bytes": 605,
+          "sha256": "055f1d5f13ae654c58cce93c0b6fa60c22496fdbfcaabf0a982632445b7a11e8"
+        },
+        "06009_lr.dat": {
+          "relative_path": "datasets/real/ecg/PTB_XL/records100/06000/06009_lr.dat",
+          "size_bytes": 24000,
+          "sha256": "9f6ede122968bfec6a0f350d480182db06ead3d6acce843b0e540f77e4ca2a04"
+        },
+        "06009_lr.hea": {
+          "relative_path": "datasets/real/ecg/PTB_XL/records100/06000/06009_lr.hea",
+          "size_bytes": 600,
+          "sha256": "94ef5c56be7138a6384a427d050a2458693257eddb19e49b8acd69335432e21a"
+        },
+        "06010_lr.dat": {
+          "relative_path": "datasets/real/ecg/PTB_XL/records100/06000/06010_lr.dat",
+          "size_bytes": 24000,
+          "sha256": "91c0f7ac5a01095e26a376ef1ec803cce4f27ae25fb0eb9cf1e3ef5f5662fcaa"
+        }
+      }
+    },
+    "mimic_iv_demo": {
+      "dataset_name": "MIMIC-IV Clinical Database Demo",
+      "modality": "Clinical Laboratory Observations & Hospital Admissions",
+      "version": "2.2",
+      "official_source": "https://physionet.org/content/mimic-iv-demo/2.2/",
+      "license": "PhysioNet Credentialed Data Use Agreement / Open Access Demo Subset",
+      "citation": "Johnson, A. E. W., Bulgarelli, L., Shen, L., et al. MIMIC-IV, a freely accessible electronic health record dataset. Scientific Data 10, 1 (2023). DOI: 10.1038/s41597-022-01899-x",
+      "access_conditions": "PhysioNet Demo Open Data (No HIPAA credentialing required for 100-patient demo)",
+      "expected_format": "GZIP compressed CSV (.csv.gz)",
+      "status": "VERIFIED",
+      "total_files": 10,
+      "total_size_bytes": 14398151,
+      "total_size_mb": 13.73,
+      "total_observations": 107727,
+      "distinct_patients": 100,
+      "verification_details": {
+        "dataset_name": "MIMIC-IV Demo",
+        "version": "2.2",
+        "verification_timestamp_utc": "2026-11-07T08:30:52.147018+00:00",
+        "status": "VERIFIED",
+        "tables_verified": {
+          "labevents": {
+            "gz_exists": true,
+            "csv_exists": true,
+            "valid": true,
+            "issues": [],
+            "gz_size_bytes": 1963979,
+            "gz_sha256": "d51a4cf1ea63245abe7d544b0d50a928e9ee2ec5eb9a5ce85500aed0bd6c6dfc",
+            "gz_valid_archive": true,
+            "row_count": 107727,
+            "column_count": 16,
+            "columns": [
+              "labevent_id",
+              "subject_id",
+              "hadm_id",
+              "specimen_id",
+              "itemid",
+              "order_provider_id",
+              "charttime",
+              "storetime",
+              "value",
+              "valuenum",
+              "valueuom",
+              "ref_range_lower",
+              "ref_range_upper",
+              "flag",
+              "priority",
+              "comments"
+            ],
+            "required_columns_present": true,
+            "distinct_subjects": 100,
+            "distinct_items": 498,
+            "numeric_observations_count": 95246,
+            "abnormal_flagged_count": 40275
+          },
+          "d_labitems": {
+            "gz_exists": true,
+            "csv_exists": true,
+            "valid": true,
+            "issues": [],
+            "gz_size_bytes": 13520,
+            "gz_sha256": "72ea5f020469fd24543bd98ab3bd0a4f645a5a4b7802d9d52af20d736f9d76db",
+            "gz_valid_archive": true,
+            "row_count": 1622,
+            "column_count": 4,
+            "columns": [
+              "itemid",
+              "label",
+              "fluid",
+              "category"
+            ],
+            "required_columns_present": true,
+            "distinct_item_definitions": 1622
+          },
+          "admissions": {
+            "gz_exists": true,
+            "csv_exists": true,
+            "valid": true,
+            "issues": [],
+            "gz_size_bytes": 11072,
+            "gz_sha256": "910b9f160ffdf1e08ea673585393f347c773ccc87d66875c627584a903ae8493",
+            "gz_valid_archive": true,
+            "row_count": 275,
+            "column_count": 16,
+            "columns": [
+              "subject_id",
+              "hadm_id",
+              "admittime",
+              "dischtime",
+              "deathtime",
+              "admission_type",
+              "admit_provider_id",
+              "admission_location",
+              "discharge_location",
+              "insurance",
+              "language",
+              "marital_status",
+              "race",
+              "edregtime",
+              "edouttime",
+              "hospital_expire_flag"
+            ],
+            "required_columns_present": true
+          },
+          "patients": {
+            "gz_exists": true,
+            "csv_exists": true,
+            "valid": true,
+            "issues": [],
+            "gz_size_bytes": 1083,
+            "gz_sha256": "59dcc6cd8450ddf03ad32cc7d76e41caa4c9633541715987f590c74835cf6fae",
+            "gz_valid_archive": true,
+            "row_count": 100,
+            "column_count": 6,
+            "columns": [
+              "subject_id",
+              "gender",
+              "anchor_age",
+              "anchor_year",
+              "anchor_year_group",
+              "dod"
+            ],
+            "required_columns_present": true,
+            "total_cohort_patients": 100
+          }
+        },
+        "total_observations": 107727,
+        "distinct_patients": 100,
+        "distinct_analytes": 1622,
+        "errors": [],
+        "unmapped_item_ids_count": 0
+      },
+      "files": {
+        "admissions.csv": {
+          "relative_path": "datasets/real/laboratory/MIMIC_IV_Demo/admissions.csv",
+          "size_bytes": 47370,
+          "sha256": "b08247c945ce0c69c505cf3427c6442135b89d9ea6315a89d4adb7b1733ce1d4"
+        },
+        "admissions.csv.gz": {
+          "relative_path": "datasets/real/laboratory/MIMIC_IV_Demo/admissions.csv.gz",
+          "size_bytes": 11072,
+          "sha256": "910b9f160ffdf1e08ea673585393f347c773ccc87d66875c627584a903ae8493"
+        },
+        "d_labitems.csv": {
+          "relative_path": "datasets/real/laboratory/MIMIC_IV_Demo/d_labitems.csv",
+          "size_bytes": 63564,
+          "sha256": "6a758494be345531d17ff3f2efcb0fefad78e7bfce83a4168f4ab5132e148856"
+        },
+        "d_labitems.csv.gz": {
+          "relative_path": "datasets/real/laboratory/MIMIC_IV_Demo/d_labitems.csv.gz",
+          "size_bytes": 13520,
+          "sha256": "72ea5f020469fd24543bd98ab3bd0a4f645a5a4b7802d9d52af20d736f9d76db"
+        },
+        "labevents.csv": {
+          "relative_path": "datasets/real/laboratory/MIMIC_IV_Demo/labevents.csv",
+          "size_bytes": 12265209,
+          "sha256": "f3feb488a9b7c6039e47a30d4f0ff9cd869fedf0e02df6c250d7405c0db1a8d9"
+        },
+        "labevents.csv.gz": {
+          "relative_path": "datasets/real/laboratory/MIMIC_IV_Demo/labevents.csv.gz",
+          "size_bytes": 1963979,
+          "sha256": "d51a4cf1ea63245abe7d544b0d50a928e9ee2ec5eb9a5ce85500aed0bd6c6dfc"
+        },
+        "LICENSE.txt": {
+          "relative_path": "datasets/real/laboratory/MIMIC_IV_Demo/LICENSE.txt",
+          "size_bytes": 25815,
+          "sha256": "bcdfcd4f31c790e30fb645dc36414907172405897adff329ad379eed85d12017"
+        },
+        "patients.csv": {
+          "relative_path": "datasets/real/laboratory/MIMIC_IV_Demo/patients.csv",
+          "size_bytes": 3573,
+          "sha256": "d6f7f45cad83a977cfe40cf80572ad13df3970071c5f91bf2fd319c3903516f0"
+        },
+        "patients.csv.gz": {
+          "relative_path": "datasets/real/laboratory/MIMIC_IV_Demo/patients.csv.gz",
+          "size_bytes": 1083,
+          "sha256": "59dcc6cd8450ddf03ad32cc7d76e41caa4c9633541715987f590c74835cf6fae"
+        },
+        "SHA256SUMS.txt": {
+          "relative_path": "datasets/real/laboratory/MIMIC_IV_Demo/SHA256SUMS.txt",
+          "size_bytes": 2966,
+          "sha256": "19dfd55fac45035ba8e9f4c7e59180ee5184e877504f098e517a434d2646366a"
+        }
+      }
+    },
+    "nih_chest_xray": {
+      "dataset_name": "NIH ChestX-ray14",
+      "modality": "Chest Radiography (CXR)",
+      "version": "v2020",
+      "official_source": "https://nihcc.app.box.com/v/ChestXray-NIHCC",
+      "license": "Public Domain / U.S. Government Work (CC0 1.0)",
+      "citation": "Wang, X., Peng, Y., Lu, L., Lu, Z., Bagheri, M., & Summers, R. M. ChestX-ray8: Hospital-scale Chest X-ray Database and Benchmarks. IEEE CVPR 2017, pp. 2097-2106.",
+      "access_conditions": "Open access with proper attribution and non-clinical diagnosis disclaimer",
+      "expected_format": "Lossless 8-bit / 16-bit PNG radiographs",
+      "status": "VERIFIED",
+      "total_files": 11,
+      "total_size_bytes": 12519129,
+      "total_size_mb": 11.94,
+      "radiographs_count": 10,
+      "verification_details": {
+        "dataset_name": "NIH ChestX-ray14",
+        "version": "v2020",
+        "verification_timestamp_utc": "2026-11-07T08:30:52.405411+00:00",
+        "status": "VERIFIED",
+        "metadata_verified": true,
+        "expected_count": 10,
+        "verified_images_count": 10,
+        "failed_images_count": 0,
+        "image_details": [
+          {
+            "filename": "00000001_000.png",
+            "size_bytes": 182547,
+            "sha256": "c8cbe59e6b9b186060dc68e63965658fa6b5b3ada6648d25c189b8b69b43cd4c",
+            "valid": true,
+            "issues": [],
+            "patient_id": 1,
+            "finding_labels": "Cardiomegaly",
+            "view_position": "PA",
+            "patient_age": 57,
+            "patient_gender": "M",
+            "dimensions": "512x512",
+            "mode": "L",
+            "pixel_std_dev": 67.36,
+            "pixel_dynamic_range": [
+              0.0,
+              255.0
+            ]
+          },
+          {
+            "filename": "00000089_000.png",
+            "size_bytes": 441551,
+            "sha256": "f47b0dbd8b198c7f6fa98aa6fe19f0e18bf4c9bdedf19dd68b47864d22a636fd",
+            "valid": true,
+            "issues": [],
+            "patient_id": 89,
+            "finding_labels": "Infiltration",
+            "view_position": "PA",
+            "patient_age": 61,
+            "patient_gender": "F",
+            "dimensions": "1024x1024",
+            "mode": "L",
+            "pixel_std_dev": 64.04,
+            "pixel_dynamic_range": [
+              0.0,
+              255.0
+            ]
+          },
+          {
+            "filename": "00000245_001.png",
+            "size_bytes": 420796,
+            "sha256": "640e5092943edc81d1ede0bc6ab294890e5233e405d35033c64fb5f7a6641fb0",
+            "valid": true,
+            "issues": [],
+            "patient_id": 245,
+            "finding_labels": "Fibrosis|Pleural_Thickening",
+            "view_position": "PA",
+            "patient_age": 29,
+            "patient_gender": "M",
+            "dimensions": "1024x1024",
+            "mode": "L",
+            "pixel_std_dev": 65.15,
+            "pixel_dynamic_range": [
+              0.0,
+              255.0
+            ]
+          },
+          {
+            "filename": "00000583_047.png",
+            "size_bytes": 358461,
+            "sha256": "6b31f2a25e3f1fa1f7da4d8b4038abd70fcdb6cd0a06eb57e51c685cbb6616fb",
+            "valid": true,
+            "issues": [],
+            "patient_id": 583,
+            "finding_labels": "No Finding",
+            "view_position": "AP",
+            "patient_age": 40,
+            "patient_gender": "F",
+            "dimensions": "1024x1024",
+            "mode": "L",
+            "pixel_std_dev": 55.66,
+            "pixel_dynamic_range": [
+              0.0,
+              255.0
+            ]
+          },
+          {
+            "filename": "00000830_002.png",
+            "size_bytes": 384746,
+            "sha256": "8f6f0328ea87bfae9e1be542e17812ff6b9df9e2cdd95550906b427edb08dce9",
+            "valid": true,
+            "issues": [],
+            "patient_id": 830,
+            "finding_labels": "No Finding",
+            "view_position": "AP",
+            "patient_age": 51,
+            "patient_gender": "F",
+            "dimensions": "1024x1024",
+            "mode": "L",
+            "pixel_std_dev": 66.52,
+            "pixel_dynamic_range": [
+              0.0,
+              255.0
+            ]
+          },
+          {
+            "filename": "00000911_000.png",
+            "size_bytes": 400358,
+            "sha256": "7d34620d63a44278989b64891ae1ead72b4cedfb3fc34f2c5848d4cbab71b233",
+            "valid": true,
+            "issues": [],
+            "patient_id": 911,
+            "finding_labels": "No Finding",
+            "view_position": "PA",
+            "patient_age": 14,
+            "patient_gender": "M",
+            "dimensions": "1024x1024",
+            "mode": "L",
+            "pixel_std_dev": 55.79,
+            "pixel_dynamic_range": [
+              1.0,
+              245.0
+            ]
+          },
+          {
+            "filename": "00001075_000.png",
+            "size_bytes": 397223,
+            "sha256": "67a06f19dac8b6d3258434ec17f8bf1fc044e9d7473445712252704073e7358c",
+            "valid": true,
+            "issues": [],
+            "patient_id": 1075,
+            "finding_labels": "Infiltration",
+            "view_position": "PA",
+            "patient_age": 59,
+            "patient_gender": "F",
+            "dimensions": "1024x1024",
+            "mode": "L",
+            "pixel_std_dev": 78.05,
+            "pixel_dynamic_range": [
+              0.0,
+              245.0
+            ]
+          },
+          {
+            "filename": "00001151_006.png",
+            "size_bytes": 377552,
+            "sha256": "bc02d9a3bb16f1db5f73a6e9644b557a20d3a67766b8ce330fcda7d01194a78b",
+            "valid": true,
+            "issues": [],
+            "patient_id": 1151,
+            "finding_labels": "No Finding",
+            "view_position": "AP",
+            "patient_age": 54,
+            "patient_gender": "F",
+            "dimensions": "1024x1024",
+            "mode": "L",
+            "pixel_std_dev": 54.0,
+            "pixel_dynamic_range": [
+              0.0,
+              255.0
+            ]
+          },
+          {
+            "filename": "00001232_004.png",
+            "size_bytes": 373615,
+            "sha256": "60ff6ee9bfdcac45ae4e6a9505034d60672f5519026d0c02cf1a862fd750514d",
+            "valid": true,
+            "issues": [],
+            "patient_id": 1232,
+            "finding_labels": "No Finding",
+            "view_position": "PA",
+            "patient_age": 62,
+            "patient_gender": "F",
+            "dimensions": "1024x1024",
+            "mode": "L",
+            "pixel_std_dev": 72.76,
+            "pixel_dynamic_range": [
+              0.0,
+              255.0
+            ]
+          },
+          {
+            "filename": "00027426_000.png",
+            "size_bytes": 178781,
+            "sha256": "c03ad7e574b14cf8442e61f9a4e849997b5e09f645ece069b714e5d4c5d8a2c2",
+            "valid": true,
+            "issues": [],
+            "patient_id": 27426,
+            "finding_labels": "No Finding",
+            "view_position": "PA",
+            "patient_age": 53,
+            "patient_gender": "M",
+            "dimensions": "512x512",
+            "mode": "L",
+            "pixel_std_dev": 67.9,
+            "pixel_dynamic_range": [
+              0.0,
+              241.0
+            ]
+          }
+        ],
+        "errors": [],
+        "metadata_total_radiographs": 112120,
+        "metadata_total_patients": 30805
+      },
+      "files": {
+        "00000001_000.png": {
+          "relative_path": "datasets/real/chest_xray/NIH_ChestXray14/00000001_000.png",
+          "size_bytes": 182547,
+          "sha256": "c8cbe59e6b9b186060dc68e63965658fa6b5b3ada6648d25c189b8b69b43cd4c"
+        },
+        "00000089_000.png": {
+          "relative_path": "datasets/real/chest_xray/NIH_ChestXray14/00000089_000.png",
+          "size_bytes": 441551,
+          "sha256": "f47b0dbd8b198c7f6fa98aa6fe19f0e18bf4c9bdedf19dd68b47864d22a636fd"
+        },
+        "00000245_001.png": {
+          "relative_path": "datasets/real/chest_xray/NIH_ChestXray14/00000245_001.png",
+          "size_bytes": 420796,
+          "sha256": "640e5092943edc81d1ede0bc6ab294890e5233e405d35033c64fb5f7a6641fb0"
+        },
+        "00000583_047.png": {
+          "relative_path": "datasets/real/chest_xray/NIH_ChestXray14/00000583_047.png",
+          "size_bytes": 358461,
+          "sha256": "6b31f2a25e3f1fa1f7da4d8b4038abd70fcdb6cd0a06eb57e51c685cbb6616fb"
+        },
+        "00000830_002.png": {
+          "relative_path": "datasets/real/chest_xray/NIH_ChestXray14/00000830_002.png",
+          "size_bytes": 384746,
+          "sha256": "8f6f0328ea87bfae9e1be542e17812ff6b9df9e2cdd95550906b427edb08dce9"
+        },
+        "00000911_000.png": {
+          "relative_path": "datasets/real/chest_xray/NIH_ChestXray14/00000911_000.png",
+          "size_bytes": 400358,
+          "sha256": "7d34620d63a44278989b64891ae1ead72b4cedfb3fc34f2c5848d4cbab71b233"
+        },
+        "00001075_000.png": {
+          "relative_path": "datasets/real/chest_xray/NIH_ChestXray14/00001075_000.png",
+          "size_bytes": 397223,
+          "sha256": "67a06f19dac8b6d3258434ec17f8bf1fc044e9d7473445712252704073e7358c"
+        },
+        "00001151_006.png": {
+          "relative_path": "datasets/real/chest_xray/NIH_ChestXray14/00001151_006.png",
+          "size_bytes": 377552,
+          "sha256": "bc02d9a3bb16f1db5f73a6e9644b557a20d3a67766b8ce330fcda7d01194a78b"
+        },
+        "00001232_004.png": {
+          "relative_path": "datasets/real/chest_xray/NIH_ChestXray14/00001232_004.png",
+          "size_bytes": 373615,
+          "sha256": "60ff6ee9bfdcac45ae4e6a9505034d60672f5519026d0c02cf1a862fd750514d"
+        },
+        "00027426_000.png": {
+          "relative_path": "datasets/real/chest_xray/NIH_ChestXray14/00027426_000.png",
+          "size_bytes": 178781,
+          "sha256": "c03ad7e574b14cf8442e61f9a4e849997b5e09f645ece069b714e5d4c5d8a2c2"
+        },
+        "Data_Entry_2017_v2020.csv": {
+          "relative_path": "datasets/real/chest_xray/NIH_ChestXray14/Data_Entry_2017_v2020.csv",
+          "size_bytes": 9003499,
+          "sha256": "dc1d2df67fdc1c5a7601d48699cda2b13dc2c4841488b4183dcf04884dbaca11"
+        }
+      }
+    },
+    "brats_2024": {
+      "dataset_name": "RSNA-ASNR-MICCAI BraTS 2024 Adult Glioma Post-Treatment & Subtyping Benchmark",
+      "modality": "Multi-parametric Brain MRI & Segmentation Masks",
+      "version": "2024 Adult Glioma Challenge",
+      "official_source": "https://www.synapse.org/Synapse:syn53708249",
+      "license": "Synapse Data Use Agreement / Non-commercial academic research (CC BY-NC-SA 4.0)",
+      "citation": "Baid, U., et al. The RSNA-ASNR-MICCAI BraTS 2021 Benchmark on Brain Tumor Segmentation and Radiogenomic Classification. Nature Communications (2021 / 2024 update).",
+      "access_conditions": "Synapse Account Registration & Terms Acceptance Required (syn53708249)",
+      "expected_format": "NIfTI-1 3D Volumes (.nii.gz)",
+      "status": "ACCESS_REQUIRED",
+      "total_files": 1,
+      "total_size_bytes": 870,
+      "total_size_mb": 0.0,
+      "nifti_volumes_count": 0,
+      "verification_details": {
+        "dataset_name": "BraTS 2024",
+        "version": "2024 Adult Glioma Challenge",
+        "verification_timestamp_utc": "2026-11-07T08:30:52.657935+00:00",
+        "status": "ACCESS_REQUIRED",
+        "subject_id": null,
+        "sequences_verified": {},
+        "geometry_compatible": false,
+        "segmentation_labels_found": [],
+        "errors": [
+          "BraTS 2024 requires Synapse account terms acceptance. No local NIfTI files present."
+        ]
+      },
+      "files": {
+        "SYNAPSE_ACCESS_INFO.md": {
+          "relative_path": "datasets/real/brain_mri/BraTS_2024/SYNAPSE_ACCESS_INFO.md",
+          "size_bytes": 870,
+          "sha256": "a56641250557239295db5e8e5608d94505bc4794e433097c3e1a01645bc05650"
+        }
+      }
+    }
+  },
+  "last_updated_utc": "2026-11-07T08:30:52.694709+00:00"
+}

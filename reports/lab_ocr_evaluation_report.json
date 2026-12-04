@@ -1,0 +1,11 @@
+{
+  "total_ground_truth_tests": 2,
+  "total_extracted_tests": 2,
+  "metrics": {
+    "ocr_character_accuracy": 1.0,
+    "character_error_rate": 0.0,
+    "field_level_extraction_accuracy": 1.0,
+    "exact_match_accuracy": 1.0,
+    "extraction_error_rate": 0.0
+  }
+}

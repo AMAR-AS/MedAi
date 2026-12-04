@@ -1,0 +1,9 @@
+BraTS 2024 Neuro-Oncology MRI Benchmark — Case 01
+Status: ACCESS_REQUIRED
+Official Synapse Challenge: syn53708249 (https://www.synapse.org/Synapse:syn53708249)
+License: Synapse Data Use Agreement / CC BY-NC-SA 4.0 (Non-Commercial Academic Research)
+
+To evaluate this case with authentic 3D NIfTI volumes:
+1. Accept terms on Synapse and place subject directory into datasets/real/brain_mri/BraTS_2024/
+2. Run python scripts/datasets/verify_brats.py to verify affine geometry and segmentation masks.
+All synthetic 2D ellipse placeholders have been strictly quarantined and removed from this active pack.

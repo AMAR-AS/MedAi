@@ -1,0 +1,73 @@
+{
+  "model_name": "ECG1DResNet",
+  "total_evaluated_samples": 3,
+  "macro_metrics": {
+    "macro_auroc": 1.0,
+    "macro_f1_score": 0.4286
+  },
+  "per_class_metrics": {
+    "Normal Sinus Rhythm": {
+      "auroc": 1.0,
+      "sensitivity": 1.0,
+      "recall": 1.0,
+      "specificity": 1.0,
+      "precision": 1.0,
+      "f1_score": 1.0,
+      "support": 1
+    },
+    "Atrial Fibrillation": {
+      "auroc": 1.0,
+      "sensitivity": 1.0,
+      "recall": 1.0,
+      "specificity": 1.0,
+      "precision": 1.0,
+      "f1_score": 1.0,
+      "support": 1
+    },
+    "Sinus Tachycardia": {
+      "auroc": 1.0,
+      "sensitivity": 1.0,
+      "recall": 1.0,
+      "specificity": 1.0,
+      "precision": 1.0,
+      "f1_score": 1.0,
+      "support": 1
+    },
+    "Sinus Bradycardia": {
+      "auroc": "N/A",
+      "sensitivity": 0.0,
+      "recall": 0.0,
+      "specificity": 1.0,
+      "precision": 0.0,
+      "f1_score": 0.0,
+      "support": 0
+    },
+    "Myocardial Infarction / Ischemia": {
+      "auroc": "N/A",
+      "sensitivity": 0.0,
+      "recall": 0.0,
+      "specificity": 1.0,
+      "precision": 0.0,
+      "f1_score": 0.0,
+      "support": 0
+    },
+    "Conduction Disturbance": {
+      "auroc": "N/A",
+      "sensitivity": 0.0,
+      "recall": 0.0,
+      "specificity": 1.0,
+      "precision": 0.0,
+      "f1_score": 0.0,
+      "support": 0
+    },
+    "Ventricular Arrhythmia": {
+      "auroc": "N/A",
+      "sensitivity": 0.0,
+      "recall": 0.0,
+      "specificity": 1.0,
+      "precision": 0.0,
+      "f1_score": 0.0,
+      "support": 0
+    }
+  }
+}

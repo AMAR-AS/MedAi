@@ -1,0 +1,616 @@
+[
+  {
+    "dataset": "PTB_XL",
+    "version": "1.0.3",
+    "source_url": "https://physionet.org/files/ptb-xl/1.0.3/ptbxl_database.csv",
+    "destination_file": "datasets/real/ecg/PTB_XL/ptbxl_database.csv",
+    "file_size_bytes": 6594879,
+    "sha256": "7600de9c1b27d181d850b3c6038a35d7c3ddb6bb33b702e3a20252a6859d216b",
+    "status": "CACHE_HIT",
+    "timestamp_utc": "2026-11-07T08:13:30.104749+00:00"
+  },
+  {
+    "dataset": "PTB_XL",
+    "version": "1.0.3",
+    "source_url": "https://physionet.org/files/ptb-xl/1.0.3/scp_statements.csv",
+    "destination_file": "datasets/real/ecg/PTB_XL/scp_statements.csv",
+    "file_size_bytes": 9720,
+    "sha256": "ad05b0b1fcae83bb1230755ad9cfc7c96f303feddc08a4a9ad5bdc9ca63bac8f",
+    "status": "CACHE_HIT",
+    "timestamp_utc": "2026-11-07T08:13:30.112379+00:00"
+  },
+  {
+    "dataset": "PTB_XL",
+    "version": "1.0.3",
+    "source_url": "https://physionet.org/files/ptb-xl/1.0.3/LICENSE.txt",
+    "destination_file": "datasets/real/ecg/PTB_XL/LICENSE.txt",
+    "file_size_bytes": 14842,
+    "sha256": "9a78e7f22742dde9f66ae235ec793ba2212019dc4d0ced75c4da09ced0b35fb2",
+    "status": "DOWNLOADED",
+    "timestamp_utc": "2026-11-07T08:13:32.519712+00:00"
+  },
+  {
+    "dataset": "PTB_XL",
+    "version": "1.0.3",
+    "source_url": "https://physionet.org/files/ptb-xl/1.0.3/SHA256SUMS.txt",
+    "destination_file": "datasets/real/ecg/PTB_XL/SHA256SUMS.txt",
+    "file_size_bytes": 8284204,
+    "sha256": "b7224b92b341511ec3ceb13dc6652079b2c36a06504bcb49506f157f51dc695d",
+    "status": "DOWNLOADED",
+    "timestamp_utc": "2026-11-07T08:14:16.445457+00:00"
+  },
+  {
+    "dataset": "PTB_XL",
+    "version": "1.0.3",
+    "source_url": "https://physionet.org/files/ptb-xl/1.0.3/MD5SUMS.txt",
+    "destination_file": "datasets/real/ecg/PTB_XL/MD5SUMS.txt",
+    "status": "HTTP_ERROR_404",
+    "error_detail": "Not Found",
+    "timestamp_utc": "2026-11-07T08:14:17.791097+00:00"
+  },
+  {
+    "dataset": "PTB_XL",
+    "version": "1.0.3",
+    "source_url": "https://physionet.org/files/ptb-xl/1.0.3/records100/06000/06000_lr.hea",
+    "destination_file": "datasets/real/ecg/PTB_XL/records100/06000/06000_lr.hea",
+    "file_size_bytes": 597,
+    "sha256": "263923e4a591f6db41f2258aef4c43e7f6325e2e92f602e3b97f56892b745d7f",
+    "status": "DOWNLOADED",
+    "timestamp_utc": "2026-11-07T08:14:20.186591+00:00"
+  },
+  {
+    "dataset": "PTB_XL",
+    "version": "1.0.3",
+    "source_url": "https://physionet.org/files/ptb-xl/1.0.3/records100/06000/06000_lr.dat",
+    "destination_file": "datasets/real/ecg/PTB_XL/records100/06000/06000_lr.dat",
+    "file_size_bytes": 24000,
+    "sha256": "727064218a86c90481e86f0e089db2debacd277b4ac5e1c34335f84a3c89982d",
+    "status": "DOWNLOADED",
+    "timestamp_utc": "2026-11-07T08:14:23.151819+00:00"
+  },
+  {
+    "dataset": "PTB_XL",
+    "version": "1.0.3",
+    "source_url": "https://physionet.org/files/ptb-xl/1.0.3/records100/06000/06001_lr.hea",
+    "destination_file": "datasets/real/ecg/PTB_XL/records100/06000/06001_lr.hea",
+    "file_size_bytes": 605,
+    "sha256": "66bb1c8265b1aeaa2b15b37c3482e9f5a2112dc73b599fcd0c34ba7eb5aed80b",
+    "status": "DOWNLOADED",
+    "timestamp_utc": "2026-11-07T08:14:25.462184+00:00"
+  },
+  {
+    "dataset": "PTB_XL",
+    "version": "1.0.3",
+    "source_url": "https://physionet.org/files/ptb-xl/1.0.3/records100/06000/06001_lr.dat",
+    "destination_file": "datasets/real/ecg/PTB_XL/records100/06000/06001_lr.dat",
+    "file_size_bytes": 24000,
+    "sha256": "3a23067d7ce416a7b4d3a9a3425272537240f9d0f134549e7f1d9a3c4446f39b",
+    "status": "DOWNLOADED",
+    "timestamp_utc": "2026-11-07T08:14:27.806555+00:00"
+  },
+  {
+    "dataset": "PTB_XL",
+    "version": "1.0.3",
+    "source_url": "https://physionet.org/files/ptb-xl/1.0.3/records100/06000/06002_lr.hea",
+    "destination_file": "datasets/real/ecg/PTB_XL/records100/06000/06002_lr.hea",
+    "file_size_bytes": 603,
+    "sha256": "d07126b9cad8305a009f172a1e316a7e161248f5086e809cafd9b1c1aea0da2d",
+    "status": "DOWNLOADED",
+    "timestamp_utc": "2026-11-07T08:14:30.128808+00:00"
+  },
+  {
+    "dataset": "PTB_XL",
+    "version": "1.0.3",
+    "source_url": "https://physionet.org/files/ptb-xl/1.0.3/records100/06000/06002_lr.dat",
+    "destination_file": "datasets/real/ecg/PTB_XL/records100/06000/06002_lr.dat",
+    "file_size_bytes": 24000,
+    "sha256": "cddca95a9901ead0be6099c26984daafe478e6191d31d646e85da427b896a70e",
+    "status": "DOWNLOADED",
+    "timestamp_utc": "2026-11-07T08:14:32.732517+00:00"
+  },
+  {
+    "dataset": "PTB_XL",
+    "version": "1.0.3",
+    "source_url": "https://physionet.org/files/ptb-xl/1.0.3/records100/06000/06003_lr.hea",
+    "destination_file": "datasets/real/ecg/PTB_XL/records100/06000/06003_lr.hea",
+    "file_size_bytes": 617,
+    "sha256": "f2f4ab68ccb4faad04fb6a8c76b4246f8e2630c5fbe81d7421f10c0d9cd4bbf4",
+    "status": "DOWNLOADED",
+    "timestamp_utc": "2026-11-07T08:14:35.231706+00:00"
+  },
+  {
+    "dataset": "PTB_XL",
+    "version": "1.0.3",
+    "source_url": "https://physionet.org/files/ptb-xl/1.0.3/records100/06000/06003_lr.dat",
+    "destination_file": "datasets/real/ecg/PTB_XL/records100/06000/06003_lr.dat",
+    "file_size_bytes": 24000,
+    "sha256": "adc318dc6631bcadab97abfe3c6c5456fb46e9911452291dc1334f9b61923342",
+    "status": "DOWNLOADED",
+    "timestamp_utc": "2026-11-07T08:14:37.779117+00:00"
+  },
+  {
+    "dataset": "PTB_XL",
+    "version": "1.0.3",
+    "source_url": "https://physionet.org/files/ptb-xl/1.0.3/records100/06000/06004_lr.hea",
+    "destination_file": "datasets/real/ecg/PTB_XL/records100/06000/06004_lr.hea",
+    "file_size_bytes": 604,
+    "sha256": "d29ba83b3db9ce56da135594ac7167cc6a32222072d6b01ef561770a74c5148d",
+    "status": "DOWNLOADED",
+    "timestamp_utc": "2026-11-07T08:14:40.200020+00:00"
+  },
+  {
+    "dataset": "PTB_XL",
+    "version": "1.0.3",
+    "source_url": "https://physionet.org/files/ptb-xl/1.0.3/records100/06000/06004_lr.dat",
+    "destination_file": "datasets/real/ecg/PTB_XL/records100/06000/06004_lr.dat",
+    "file_size_bytes": 24000,
+    "sha256": "91d5f22a09b56e5499b9de78b7c748355d4f56c3af3c32009d8bf1d49f40177a",
+    "status": "DOWNLOADED",
+    "timestamp_utc": "2026-11-07T08:14:42.906959+00:00"
+  },
+  {
+    "dataset": "PTB_XL",
+    "version": "1.0.3",
+    "source_url": "https://physionet.org/files/ptb-xl/1.0.3/records100/06000/06005_lr.hea",
+    "destination_file": "datasets/real/ecg/PTB_XL/records100/06000/06005_lr.hea",
+    "file_size_bytes": 602,
+    "sha256": "1f74e04a4c5d519501fb5708f7dff3728d38617b39d1ba7fe320e5043aa3d754",
+    "status": "DOWNLOADED",
+    "timestamp_utc": "2026-11-07T08:14:46.111668+00:00"
+  },
+  {
+    "dataset": "PTB_XL",
+    "version": "1.0.3",
+    "source_url": "https://physionet.org/files/ptb-xl/1.0.3/records100/06000/06005_lr.dat",
+    "destination_file": "datasets/real/ecg/PTB_XL/records100/06000/06005_lr.dat",
+    "file_size_bytes": 24000,
+    "sha256": "aa49ac48c7c25b53271b4bfcd64afbe02ea2f9d98559706c56c70d541f404824",
+    "status": "DOWNLOADED",
+    "timestamp_utc": "2026-11-07T08:14:49.999466+00:00"
+  },
+  {
+    "dataset": "PTB_XL",
+    "version": "1.0.3",
+    "source_url": "https://physionet.org/files/ptb-xl/1.0.3/records100/06000/06006_lr.hea",
+    "destination_file": "datasets/real/ecg/PTB_XL/records100/06000/06006_lr.hea",
+    "file_size_bytes": 609,
+    "sha256": "5ce6ebfeb8e409d25b9c7a5408e0f7a10f7f54fe6ca75eaf79e3bc6e5686bb87",
+    "status": "DOWNLOADED",
+    "timestamp_utc": "2026-11-07T08:14:52.114371+00:00"
+  },
+  {
+    "dataset": "PTB_XL",
+    "version": "1.0.3",
+    "source_url": "https://physionet.org/files/ptb-xl/1.0.3/records100/06000/06006_lr.dat",
+    "destination_file": "datasets/real/ecg/PTB_XL/records100/06000/06006_lr.dat",
+    "file_size_bytes": 24000,
+    "sha256": "d5ea3e8c039a5a8eafc5b013bdb609b329526686b23f4406801fc4303a5dfa10",
+    "status": "DOWNLOADED",
+    "timestamp_utc": "2026-11-07T08:14:54.626670+00:00"
+  },
+  {
+    "dataset": "PTB_XL",
+    "version": "1.0.3",
+    "source_url": "https://physionet.org/files/ptb-xl/1.0.3/records100/06000/06007_lr.hea",
+    "destination_file": "datasets/real/ecg/PTB_XL/records100/06000/06007_lr.hea",
+    "file_size_bytes": 609,
+    "sha256": "ced666614bb1c4773b9ca97a0c0097420921f7543461570f1de7b96dc5ec4cfc",
+    "status": "DOWNLOADED",
+    "timestamp_utc": "2026-11-07T08:14:56.772965+00:00"
+  },
+  {
+    "dataset": "PTB_XL",
+    "version": "1.0.3",
+    "source_url": "https://physionet.org/files/ptb-xl/1.0.3/records100/06000/06007_lr.dat",
+    "destination_file": "datasets/real/ecg/PTB_XL/records100/06000/06007_lr.dat",
+    "file_size_bytes": 24000,
+    "sha256": "7c19745d166192219a3f0958ed4e3348dbe37bfbe59595c907a2a0b78eeaa84b",
+    "status": "DOWNLOADED",
+    "timestamp_utc": "2026-11-07T08:14:59.721378+00:00"
+  },
+  {
+    "dataset": "PTB_XL",
+    "version": "1.0.3",
+    "source_url": "https://physionet.org/files/ptb-xl/1.0.3/records100/06000/06008_lr.hea",
+    "destination_file": "datasets/real/ecg/PTB_XL/records100/06000/06008_lr.hea",
+    "file_size_bytes": 605,
+    "sha256": "055f1d5f13ae654c58cce93c0b6fa60c22496fdbfcaabf0a982632445b7a11e8",
+    "status": "DOWNLOADED",
+    "timestamp_utc": "2026-11-07T08:15:02.961499+00:00"
+  },
+  {
+    "dataset": "PTB_XL",
+    "version": "1.0.3",
+    "source_url": "https://physionet.org/files/ptb-xl/1.0.3/records100/06000/06008_lr.dat",
+    "destination_file": "datasets/real/ecg/PTB_XL/records100/06000/06008_lr.dat",
+    "file_size_bytes": 24000,
+    "sha256": "4c8af6b5a96095afb4c850c87d02673a8baca629eb54122cd95b9512bf8c6c65",
+    "status": "DOWNLOADED",
+    "timestamp_utc": "2026-11-07T08:15:05.566298+00:00"
+  },
+  {
+    "dataset": "PTB_XL",
+    "version": "1.0.3",
+    "source_url": "https://physionet.org/files/ptb-xl/1.0.3/records100/06000/06009_lr.hea",
+    "destination_file": "datasets/real/ecg/PTB_XL/records100/06000/06009_lr.hea",
+    "file_size_bytes": 600,
+    "sha256": "94ef5c56be7138a6384a427d050a2458693257eddb19e49b8acd69335432e21a",
+    "status": "DOWNLOADED",
+    "timestamp_utc": "2026-11-07T08:15:11.109861+00:00"
+  },
+  {
+    "dataset": "PTB_XL",
+    "version": "1.0.3",
+    "source_url": "https://physionet.org/files/ptb-xl/1.0.3/records100/06000/06009_lr.dat",
+    "destination_file": "datasets/real/ecg/PTB_XL/records100/06000/06009_lr.dat",
+    "file_size_bytes": 24000,
+    "sha256": "9f6ede122968bfec6a0f350d480182db06ead3d6acce843b0e540f77e4ca2a04",
+    "status": "DOWNLOADED",
+    "timestamp_utc": "2026-11-07T08:15:13.686114+00:00"
+  },
+  {
+    "dataset": "PTB_XL",
+    "version": "1.0.3",
+    "source_url": "https://physionet.org/files/ptb-xl/1.0.3/records100/06000/06010_lr.hea",
+    "destination_file": "datasets/real/ecg/PTB_XL/records100/06000/06010_lr.hea",
+    "file_size_bytes": 601,
+    "sha256": "0b5862349b6e671abb6b25892182bdad08d404e936545b54d511ee125e0eabd7",
+    "status": "DOWNLOADED",
+    "timestamp_utc": "2026-11-07T08:15:16.677918+00:00"
+  },
+  {
+    "dataset": "PTB_XL",
+    "version": "1.0.3",
+    "source_url": "https://physionet.org/files/ptb-xl/1.0.3/records100/06000/06010_lr.dat",
+    "destination_file": "datasets/real/ecg/PTB_XL/records100/06000/06010_lr.dat",
+    "file_size_bytes": 24000,
+    "sha256": "91c0f7ac5a01095e26a376ef1ec803cce4f27ae25fb0eb9cf1e3ef5f5662fcaa",
+    "status": "DOWNLOADED",
+    "timestamp_utc": "2026-11-07T08:15:19.067485+00:00"
+  },
+  {
+    "dataset": "PTB_XL",
+    "version": "1.0.3",
+    "source_url": "https://physionet.org/files/ptb-xl/1.0.3/records100/06000/06011_lr.hea",
+    "destination_file": "datasets/real/ecg/PTB_XL/records100/06000/06011_lr.hea",
+    "file_size_bytes": 603,
+    "sha256": "4b543a92d9184a9c934b2a0ef8cb58ea0ea64814fac97278329240195b178bc2",
+    "status": "DOWNLOADED",
+    "timestamp_utc": "2026-11-07T08:15:21.375033+00:00"
+  },
+  {
+    "dataset": "PTB_XL",
+    "version": "1.0.3",
+    "source_url": "https://physionet.org/files/ptb-xl/1.0.3/records100/06000/06011_lr.dat",
+    "destination_file": "datasets/real/ecg/PTB_XL/records100/06000/06011_lr.dat",
+    "file_size_bytes": 24000,
+    "sha256": "4ee626cf4e04b083bcba66e6bf444489343429900558bdbdfcdc5f65c5c5a3d4",
+    "status": "DOWNLOADED",
+    "timestamp_utc": "2026-11-07T08:15:23.769377+00:00"
+  },
+  {
+    "dataset": "PTB_XL",
+    "version": "1.0.3",
+    "source_url": "https://physionet.org/files/ptb-xl/1.0.3/records100/06000/06012_lr.hea",
+    "destination_file": "datasets/real/ecg/PTB_XL/records100/06000/06012_lr.hea",
+    "file_size_bytes": 611,
+    "sha256": "71cb2befd3486c0b7d60f1c0e6a03fb8b6e4058a030c0c1027b40625ff07a017",
+    "status": "DOWNLOADED",
+    "timestamp_utc": "2026-11-07T08:15:26.180309+00:00"
+  },
+  {
+    "dataset": "PTB_XL",
+    "version": "1.0.3",
+    "source_url": "https://physionet.org/files/ptb-xl/1.0.3/records100/06000/06012_lr.dat",
+    "destination_file": "datasets/real/ecg/PTB_XL/records100/06000/06012_lr.dat",
+    "file_size_bytes": 24000,
+    "sha256": "8953e3bd242f8567809fc2ec883d4a9d49191d9ae714f092e6fc0f2eb88e71d3",
+    "status": "DOWNLOADED",
+    "timestamp_utc": "2026-11-07T08:15:29.083662+00:00"
+  },
+  {
+    "dataset": "PTB_XL",
+    "version": "1.0.3",
+    "source_url": "https://physionet.org/files/ptb-xl/1.0.3/records100/06000/06013_lr.hea",
+    "destination_file": "datasets/real/ecg/PTB_XL/records100/06000/06013_lr.hea",
+    "file_size_bytes": 608,
+    "sha256": "550ec01125c14bb5e4e7afc75d59f3ce9ee089c8f376347ab735d848dcb19bf9",
+    "status": "DOWNLOADED",
+    "timestamp_utc": "2026-11-07T08:15:31.346088+00:00"
+  },
+  {
+    "dataset": "PTB_XL",
+    "version": "1.0.3",
+    "source_url": "https://physionet.org/files/ptb-xl/1.0.3/records100/06000/06013_lr.dat",
+    "destination_file": "datasets/real/ecg/PTB_XL/records100/06000/06013_lr.dat",
+    "file_size_bytes": 24000,
+    "sha256": "63ee40dce6b38f14c540084216c7f449b312de4536aa9f191c2299345a89deec",
+    "status": "DOWNLOADED",
+    "timestamp_utc": "2026-11-07T08:15:34.094958+00:00"
+  },
+  {
+    "dataset": "PTB_XL",
+    "version": "1.0.3",
+    "source_url": "https://physionet.org/files/ptb-xl/1.0.3/records100/06000/06014_lr.hea",
+    "destination_file": "datasets/real/ecg/PTB_XL/records100/06000/06014_lr.hea",
+    "file_size_bytes": 599,
+    "sha256": "c492fa6c537164e6d88801c6c646d9df94e8d9b316ea770d0d850e92e3195ee7",
+    "status": "DOWNLOADED",
+    "timestamp_utc": "2026-11-07T08:15:36.494015+00:00"
+  },
+  {
+    "dataset": "PTB_XL",
+    "version": "1.0.3",
+    "source_url": "https://physionet.org/files/ptb-xl/1.0.3/records100/06000/06014_lr.dat",
+    "destination_file": "datasets/real/ecg/PTB_XL/records100/06000/06014_lr.dat",
+    "file_size_bytes": 24000,
+    "sha256": "3a69c9b7756b57f989d658e91a63aef4703104299524e72ba7997e9dbe925232",
+    "status": "DOWNLOADED",
+    "timestamp_utc": "2026-11-07T08:15:38.993422+00:00"
+  },
+  {
+    "dataset": "PTB_XL",
+    "version": "1.0.3",
+    "source_url": "https://physionet.org/files/ptb-xl/1.0.3/records100/06000/06015_lr.hea",
+    "destination_file": "datasets/real/ecg/PTB_XL/records100/06000/06015_lr.hea",
+    "file_size_bytes": 606,
+    "sha256": "16b9b212ce6328dec0385a4d05c6bb7cdc23eaa3bb617062a46c431cacbf6a99",
+    "status": "DOWNLOADED",
+    "timestamp_utc": "2026-11-07T08:15:41.242709+00:00"
+  },
+  {
+    "dataset": "PTB_XL",
+    "version": "1.0.3",
+    "source_url": "https://physionet.org/files/ptb-xl/1.0.3/records100/06000/06015_lr.dat",
+    "destination_file": "datasets/real/ecg/PTB_XL/records100/06000/06015_lr.dat",
+    "file_size_bytes": 24000,
+    "sha256": "1e22893dc275d797afddcc32d14a349a80c7c0964a9af0835c649d874e57027b",
+    "status": "DOWNLOADED",
+    "timestamp_utc": "2026-11-07T08:15:44.722250+00:00"
+  },
+  {
+    "dataset": "PTB_XL",
+    "version": "1.0.3",
+    "source_url": "https://physionet.org/files/ptb-xl/1.0.3/records100/06000/06016_lr.hea",
+    "destination_file": "datasets/real/ecg/PTB_XL/records100/06000/06016_lr.hea",
+    "file_size_bytes": 600,
+    "sha256": "fafa48a0605ecd9ed5dc815c75fa6415b230ebad28e8287ece16a206ef799813",
+    "status": "DOWNLOADED",
+    "timestamp_utc": "2026-11-07T08:15:46.914438+00:00"
+  },
+  {
+    "dataset": "PTB_XL",
+    "version": "1.0.3",
+    "source_url": "https://physionet.org/files/ptb-xl/1.0.3/records100/06000/06016_lr.dat",
+    "destination_file": "datasets/real/ecg/PTB_XL/records100/06000/06016_lr.dat",
+    "file_size_bytes": 24000,
+    "sha256": "52e28fb8d0318270b3645eb6cdf260fee40cad5abe658ddbeb8043d8c9db307c",
+    "status": "DOWNLOADED",
+    "timestamp_utc": "2026-11-07T08:15:49.359633+00:00"
+  },
+  {
+    "dataset": "PTB_XL",
+    "version": "1.0.3",
+    "source_url": "https://physionet.org/files/ptb-xl/1.0.3/records100/06000/06017_lr.hea",
+    "destination_file": "datasets/real/ecg/PTB_XL/records100/06000/06017_lr.hea",
+    "file_size_bytes": 600,
+    "sha256": "0b3e4ec9999693e5e7d7ce8046d9c2d5122d0032f92353162587ca0bfbd5dd48",
+    "status": "DOWNLOADED",
+    "timestamp_utc": "2026-11-07T08:15:52.392621+00:00"
+  },
+  {
+    "dataset": "PTB_XL",
+    "version": "1.0.3",
+    "source_url": "https://physionet.org/files/ptb-xl/1.0.3/records100/06000/06017_lr.dat",
+    "destination_file": "datasets/real/ecg/PTB_XL/records100/06000/06017_lr.dat",
+    "file_size_bytes": 24000,
+    "sha256": "8b5da5db1f390a62dfa0b626ef6ac382a080627948619fff8e0116604aa7c9b1",
+    "status": "DOWNLOADED",
+    "timestamp_utc": "2026-11-07T08:15:56.967484+00:00"
+  },
+  {
+    "dataset": "PTB_XL",
+    "version": "1.0.3",
+    "source_url": "https://physionet.org/files/ptb-xl/1.0.3/records100/06000/06018_lr.hea",
+    "destination_file": "datasets/real/ecg/PTB_XL/records100/06000/06018_lr.hea",
+    "file_size_bytes": 610,
+    "sha256": "2ad4079a53f4da0e2c232938d917d44c7716caf6175d4485697da99395766914",
+    "status": "DOWNLOADED",
+    "timestamp_utc": "2026-11-07T08:15:59.294678+00:00"
+  },
+  {
+    "dataset": "PTB_XL",
+    "version": "1.0.3",
+    "source_url": "https://physionet.org/files/ptb-xl/1.0.3/records100/06000/06018_lr.dat",
+    "destination_file": "datasets/real/ecg/PTB_XL/records100/06000/06018_lr.dat",
+    "file_size_bytes": 24000,
+    "sha256": "60c33da082f14a37b8fa061ab2c2f3350574c77894a7bbab627fb9375ece1dc0",
+    "status": "DOWNLOADED",
+    "timestamp_utc": "2026-11-07T08:16:01.822031+00:00"
+  },
+  {
+    "dataset": "PTB_XL",
+    "version": "1.0.3",
+    "source_url": "https://physionet.org/files/ptb-xl/1.0.3/records100/06000/06019_lr.hea",
+    "destination_file": "datasets/real/ecg/PTB_XL/records100/06000/06019_lr.hea",
+    "file_size_bytes": 610,
+    "sha256": "9f312674dcf39698d54087f99f2e3e0579dd537f7cfc79cf4c6577042bc13040",
+    "status": "DOWNLOADED",
+    "timestamp_utc": "2026-11-07T08:16:03.992068+00:00"
+  },
+  {
+    "dataset": "PTB_XL",
+    "version": "1.0.3",
+    "source_url": "https://physionet.org/files/ptb-xl/1.0.3/records100/06000/06019_lr.dat",
+    "destination_file": "datasets/real/ecg/PTB_XL/records100/06000/06019_lr.dat",
+    "file_size_bytes": 24000,
+    "sha256": "bbb44ddb7b9a00531875e195118231ded00f8891ebfacde9fad25447fc8d18ba",
+    "status": "DOWNLOADED",
+    "timestamp_utc": "2026-11-07T08:16:06.855779+00:00"
+  },
+  {
+    "dataset": "MIMIC_IV_Demo",
+    "version": "2.2",
+    "source_url": "https://physionet.org/files/mimic-iv-demo/2.2/LICENSE.txt",
+    "destination_file": "datasets/real/laboratory/MIMIC_IV_Demo/LICENSE.txt",
+    "file_size_bytes": 25815,
+    "sha256": "bcdfcd4f31c790e30fb645dc36414907172405897adff329ad379eed85d12017",
+    "status": "DOWNLOADED",
+    "timestamp_utc": "2026-11-07T08:16:28.349674+00:00"
+  },
+  {
+    "dataset": "MIMIC_IV_Demo",
+    "version": "2.2",
+    "source_url": "https://physionet.org/files/mimic-iv-demo/2.2/SHA256SUMS.txt",
+    "destination_file": "datasets/real/laboratory/MIMIC_IV_Demo/SHA256SUMS.txt",
+    "file_size_bytes": 2966,
+    "sha256": "19dfd55fac45035ba8e9f4c7e59180ee5184e877504f098e517a434d2646366a",
+    "status": "DOWNLOADED",
+    "timestamp_utc": "2026-11-07T08:16:30.173246+00:00"
+  },
+  {
+    "dataset": "MIMIC_IV_Demo",
+    "version": "2.2",
+    "source_url": "https://physionet.org/files/mimic-iv-demo/2.2/hosp/labevents.csv.gz",
+    "destination_file": "datasets/real/laboratory/MIMIC_IV_Demo/labevents.csv.gz",
+    "file_size_bytes": 1963979,
+    "sha256": "d51a4cf1ea63245abe7d544b0d50a928e9ee2ec5eb9a5ce85500aed0bd6c6dfc",
+    "status": "CACHE_HIT",
+    "timestamp_utc": "2026-11-07T08:16:30.176918+00:00"
+  },
+  {
+    "dataset": "MIMIC_IV_Demo",
+    "version": "2.2",
+    "source_url": "https://physionet.org/files/mimic-iv-demo/2.2/hosp/d_labitems.csv.gz",
+    "destination_file": "datasets/real/laboratory/MIMIC_IV_Demo/d_labitems.csv.gz",
+    "file_size_bytes": 13520,
+    "sha256": "72ea5f020469fd24543bd98ab3bd0a4f645a5a4b7802d9d52af20d736f9d76db",
+    "status": "CACHE_HIT",
+    "timestamp_utc": "2026-11-07T08:16:30.179602+00:00"
+  },
+  {
+    "dataset": "MIMIC_IV_Demo",
+    "version": "2.2",
+    "source_url": "https://physionet.org/files/mimic-iv-demo/2.2/hosp/admissions.csv.gz",
+    "destination_file": "datasets/real/laboratory/MIMIC_IV_Demo/admissions.csv.gz",
+    "file_size_bytes": 11072,
+    "sha256": "910b9f160ffdf1e08ea673585393f347c773ccc87d66875c627584a903ae8493",
+    "status": "DOWNLOADED",
+    "timestamp_utc": "2026-11-07T08:16:31.511406+00:00"
+  },
+  {
+    "dataset": "MIMIC_IV_Demo",
+    "version": "2.2",
+    "source_url": "https://physionet.org/files/mimic-iv-demo/2.2/hosp/patients.csv.gz",
+    "destination_file": "datasets/real/laboratory/MIMIC_IV_Demo/patients.csv.gz",
+    "file_size_bytes": 1083,
+    "sha256": "59dcc6cd8450ddf03ad32cc7d76e41caa4c9633541715987f590c74835cf6fae",
+    "status": "DOWNLOADED",
+    "timestamp_utc": "2026-11-07T08:16:33.008314+00:00"
+  },
+  {
+    "dataset": "NIH_ChestXray14",
+    "version": "v2020",
+    "source_url": "https://nihcc.box.com/shared/static/vfk49d74nhbxq3nqjg0900w5nvkorp5c.gz",
+    "destination_file": "datasets/real/chest_xray/NIH_ChestXray14/00001075_000.png",
+    "file_size_bytes": 397223,
+    "sha256": "67a06f19dac8b6d3258434ec17f8bf1fc044e9d7473445712252704073e7358c",
+    "finding_labels": "Infiltration",
+    "patient_id": 1075,
+    "status": "DOWNLOADED",
+    "timestamp_utc": "2026-11-07T08:17:43.422581+00:00"
+  },
+  {
+    "dataset": "NIH_ChestXray14",
+    "version": "v2020",
+    "source_url": "https://nihcc.box.com/shared/static/vfk49d74nhbxq3nqjg0900w5nvkorp5c.gz",
+    "destination_file": "datasets/real/chest_xray/NIH_ChestXray14/00001151_006.png",
+    "file_size_bytes": 377552,
+    "sha256": "bc02d9a3bb16f1db5f73a6e9644b557a20d3a67766b8ce330fcda7d01194a78b",
+    "finding_labels": "No Finding",
+    "patient_id": 1151,
+    "status": "DOWNLOADED",
+    "timestamp_utc": "2026-11-07T08:17:43.633959+00:00"
+  },
+  {
+    "dataset": "NIH_ChestXray14",
+    "version": "v2020",
+    "source_url": "https://nihcc.box.com/shared/static/vfk49d74nhbxq3nqjg0900w5nvkorp5c.gz",
+    "destination_file": "datasets/real/chest_xray/NIH_ChestXray14/00000583_047.png",
+    "file_size_bytes": 358461,
+    "sha256": "6b31f2a25e3f1fa1f7da4d8b4038abd70fcdb6cd0a06eb57e51c685cbb6616fb",
+    "finding_labels": "No Finding",
+    "patient_id": 583,
+    "status": "DOWNLOADED",
+    "timestamp_utc": "2026-11-07T08:17:43.766697+00:00"
+  },
+  {
+    "dataset": "NIH_ChestXray14",
+    "version": "v2020",
+    "source_url": "https://nihcc.box.com/shared/static/vfk49d74nhbxq3nqjg0900w5nvkorp5c.gz",
+    "destination_file": "datasets/real/chest_xray/NIH_ChestXray14/00000830_002.png",
+    "file_size_bytes": 384746,
+    "sha256": "8f6f0328ea87bfae9e1be542e17812ff6b9df9e2cdd95550906b427edb08dce9",
+    "finding_labels": "No Finding",
+    "patient_id": 830,
+    "status": "DOWNLOADED",
+    "timestamp_utc": "2026-11-07T08:17:43.888572+00:00"
+  },
+  {
+    "dataset": "NIH_ChestXray14",
+    "version": "v2020",
+    "source_url": "https://nihcc.box.com/shared/static/vfk49d74nhbxq3nqjg0900w5nvkorp5c.gz",
+    "destination_file": "datasets/real/chest_xray/NIH_ChestXray14/00001232_004.png",
+    "file_size_bytes": 373615,
+    "sha256": "60ff6ee9bfdcac45ae4e6a9505034d60672f5519026d0c02cf1a862fd750514d",
+    "finding_labels": "No Finding",
+    "patient_id": 1232,
+    "status": "DOWNLOADED",
+    "timestamp_utc": "2026-11-07T08:17:43.985550+00:00"
+  },
+  {
+    "dataset": "NIH_ChestXray14",
+    "version": "v2020",
+    "source_url": "https://nihcc.box.com/shared/static/vfk49d74nhbxq3nqjg0900w5nvkorp5c.gz",
+    "destination_file": "datasets/real/chest_xray/NIH_ChestXray14/00000245_001.png",
+    "file_size_bytes": 420796,
+    "sha256": "640e5092943edc81d1ede0bc6ab294890e5233e405d35033c64fb5f7a6641fb0",
+    "finding_labels": "Fibrosis|Pleural_Thickening",
+    "patient_id": 245,
+    "status": "DOWNLOADED",
+    "timestamp_utc": "2026-11-07T08:17:44.022013+00:00"
+  },
+  {
+    "dataset": "NIH_ChestXray14",
+    "version": "v2020",
+    "source_url": "https://nihcc.box.com/shared/static/vfk49d74nhbxq3nqjg0900w5nvkorp5c.gz",
+    "destination_file": "datasets/real/chest_xray/NIH_ChestXray14/00000089_000.png",
+    "file_size_bytes": 441551,
+    "sha256": "f47b0dbd8b198c7f6fa98aa6fe19f0e18bf4c9bdedf19dd68b47864d22a636fd",
+    "finding_labels": "Infiltration",
+    "patient_id": 89,
+    "status": "DOWNLOADED",
+    "timestamp_utc": "2026-11-07T08:17:44.100747+00:00"
+  },
+  {
+    "dataset": "NIH_ChestXray14",
+    "version": "v2020",
+    "source_url": "https://nihcc.box.com/shared/static/vfk49d74nhbxq3nqjg0900w5nvkorp5c.gz",
+    "destination_file": "datasets/real/chest_xray/NIH_ChestXray14/00000911_000.png",
+    "file_size_bytes": 400358,
+    "sha256": "7d34620d63a44278989b64891ae1ead72b4cedfb3fc34f2c5848d4cbab71b233",
+    "finding_labels": "No Finding",
+    "patient_id": 911,
+    "status": "DOWNLOADED",
+    "timestamp_utc": "2026-11-07T08:17:44.154842+00:00"
+  },
+  {
+    "dataset": "BraTS_2024",
+    "version": "2024 Adult Glioma Challenge",
+    "source_url": "https://www.synapse.org/Synapse:syn53708249",
+    "destination_file": "datasets/real/brain_mri/BraTS_2024",
+    "status": "ACCESS_REQUIRED",
+    "note": "Awaiting user Synapse account approval and Data Use Agreement acceptance.",
+    "timestamp_utc": "2026-11-07T08:18:56.801313+00:00"
+  }
+]
